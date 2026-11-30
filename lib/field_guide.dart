@@ -142,14 +142,17 @@ class _MethodGuidePageState extends State<MethodGuidePage> {
               title: Text('${n['label']} · ${n['amount']}'), subtitle: Text(n['content'] as String)),
         ],
         if(p['diagram']!=null)...[
-          Text(p['diagram']['type']=='dilution' ? 'Seyreltme ve analiz akışı' : 'Ana ve yan kol şeması',style:Theme.of(context).textTheme.titleLarge),
+          Text({'dilution','mixing'}.contains(p['diagram']['type']) ? 'Seyreltme ve analiz akışı' : 'Ana ve yan kol şeması',style:Theme.of(context).textTheme.titleLarge),
           const Text('Yatay kaydır; ayrıntı için tam ekran açıp iki parmakla büyüt.'),
           SingleChildScrollView(scrollDirection:Axis.horizontal,child:SizedBox(width:1400,child:Image.asset(
             p['diagram']['asset'] as String,key:const ValueKey('split-train-image'),semanticLabel:'${p['method']}: ${p['variant']}'))),
           OutlinedButton.icon(icon:const Icon(Icons.zoom_in),label:const Text('Şemayı tam ekran aç'),onPressed:()=>Navigator.push(context,
             MaterialPageRoute<void>(builder:(_)=>AssetTrainPage(profile:p)))),
-          GuideSection(title:'Ortak giriş',items:_objects(p['diagram']['shared']).map((n)=>'${n['label']}: ${n['content']}').toList()),
-          if(p['diagram']['dilution']!=null) GuideSection(title:'Seyreltme gazı',items:[p['diagram']['dilution']['content'] as String]),
+          GuideSection(title:p['diagram']['type']=='mixing' ? 'Baca girişi ve karıştırıcı' : 'Ortak giriş',items:_objects(p['diagram']['shared']).map((n)=>'${n['label']}: ${n['content']}').toList()),
+          if(p['diagram']['dilution']!=null) GuideSection(title:'Seyreltme gazı',items:[
+            p['diagram']['dilution']['content'] as String,
+            for(final n in _objects(p['diagram']['dilution']['nodes'] ?? [])) '${n['label']}: ${n['content']}',
+          ]),
           for(final b in _objects(p['diagram']['branches'])) GuideSection(title:b['label'] as String,
             items:_objects(b['nodes']).map((n)=>'${n['label']}: ${n['content']}').toList()),
         ],
@@ -280,7 +283,7 @@ class AssetTrainPage extends StatelessWidget {
   @override
   Widget build(BuildContext context)=>Scaffold(appBar:AppBar(title:Text(profile['method'] as String)),
     body:Center(child:InteractiveViewer(minScale:1,maxScale:12,boundaryMargin:const EdgeInsets.all(100),
-      child:Image.asset(profile['diagram']['asset'] as String,semanticLabel:'Akış bölünmeli örnekleme treni'))));
+      child:Image.asset(profile['diagram']['asset'] as String,semanticLabel:'${profile['method']}: ${profile['variant']}'))));
 }
 
 class TrainDiagram extends StatelessWidget {
@@ -331,6 +334,10 @@ class ComponentPainter extends CustomPainter {
       canvas.drawPath(Path()..moveTo(0, 18)..lineTo(43, 18)..lineTo(43, 94), stroke);
       canvas.drawPath(Path()..moveTo(68, 44)..lineTo(68, 18)..lineTo(110, 18), stroke);
       canvas.drawLine(const Offset(35, 30), const Offset(77, 30), stroke);
+    } else if (kind == 'cyclone') {
+      canvas.drawPath(Path()..moveTo(0,30)..lineTo(28,30)..lineTo(28,44),stroke);
+      canvas.drawPath(Path()..moveTo(78,44)..lineTo(78,18)..lineTo(110,18),stroke);
+      canvas.drawPath(Path()..moveTo(24,38)..lineTo(86,38)..lineTo(86,69)..lineTo(63,96)..lineTo(63,110)..lineTo(47,110)..lineTo(47,96)..lineTo(24,69)..close(),stroke);
     } else if (kind == 'filter') {
       canvas.drawLine(const Offset(0, 60), const Offset(110, 60), stroke);
       canvas.drawRRect(RRect.fromRectAndRadius(const Rect.fromLTWH(27, 25, 56, 70), const Radius.circular(8)), Paint()..color = const Color(0xFFE5B971));

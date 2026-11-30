@@ -4540,6 +4540,426 @@
       "correctIndex": 0,
       "explanation": "1 kPa=10 hPa. D28 PDF14’teki 1013,25 kPa normal koşul yazımı görüntüde de vardır; hPa ile aynı sayı kabul edilmez. Kaynak yazımı hesap referansı yapılmadan kontrol edilir.",
       "source": "D28:14; SI basınç ön ekleri"
+    },
+    {
+      "id": "q206",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Klor / halojenler"
+      ],
+      "standards": [
+        "EPA Method 26A"
+      ],
+      "prompt": "EPA26A’da doymuş numune gazında siklonun durumu nedir?",
+      "choices": [
+        "Gereklidir; prob ile filtre arasına, ısıtmalı kutuya yerleştirilir.",
+        "Her zaman yasaktır.",
+        "Filtre sonrasındaki 50 mL impinger siklonun kendisidir.",
+        "Yalnız silika jelden sonra kullanılır."
+      ],
+      "correctIndex": 0,
+      "explanation": "§6.1.4 doymuş gaz için siklon ister; §8.1.3 yerini tanımlar. Siklon ile filtre sonrası isteğe bağlı kondensat impingeri farklı işlevli ve farklı konumlu bileşenlerdir.",
+      "source": "W11:3-4,6 — §6.1.4–6, §8.1.3"
+    },
+    {
+      "id": "q207",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Klor / halojenler"
+      ],
+      "standards": [
+        "EPA Method 26A"
+      ],
+      "prompt": "EPA26A’da siklon kullanıldıysa ilk 30 dk kurutma sonunda görünür sıvı varsa ne yapılır?",
+      "choices": [
+        "15’er dakikalık kurutma ve kontrol, siklon tamamen kuruyana kadar tekrarlanır.",
+        "Tam 30 dk sonunda mutlaka durulur.",
+        "Sıvı doğrudan silika jel kabına dökülür.",
+        "Bu süre baca gazı örnek hacmine eklenir."
+      ],
+      "correctIndex": 0,
+      "explanation": "§8.1.6’nın koşulu siklonun kullanılması veya filtrede görünür sıvı bulunmasıdır. Amaç tutulan asit gazlarını impingerlere geçirmek; bu aşama baca örnekleme süresi değildir.",
+      "source": "W11:7 — §8.1.6"
+    },
+    {
+      "id": "q208",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Klor / halojenler"
+      ],
+      "standards": [
+        "EPA Method 26A"
+      ],
+      "prompt": "EPA26A kurutma örneğinde ΔH=1 inH₂O yaklaşık hangi büyüklüktür?",
+      "choices": [
+        "249 Pa basınç farkı",
+        "1 L/dk sabit debi",
+        "25,4 L toplam hacim",
+        "1 °C sıcaklık artışı"
+      ],
+      "correctIndex": 0,
+      "explanation": "inH₂O su sütunu basınç birimidir. ΔH orifis basınç farkını belirtir; kalibrasyon/cihaz bağıntısı olmadan bunu doğrudan pompa debisi diye okumak doğru değildir.",
+      "source": "W11:7 — §8.1.6; birim dönüşümü"
+    },
+    {
+      "id": "q209",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Klor / halojenler"
+      ],
+      "standards": [
+        "EPA Method 26A"
+      ],
+      "prompt": "EPA26A kondensat impingeri boşaltılıp yeniden 50 mL asitle doldurulursa nem bilançosunda ne korunur?",
+      "choices": [
+        "Çıkarılan numune saklanır; eklenen reaktif hacmi ayrıca kaydedilir.",
+        "Çıkarılan sıvı atılır.",
+        "Eklenen bütün asit hacmi baca nemi sayılır.",
+        "Son DGM okuması başa eşitlenir."
+      ],
+      "correctIndex": 0,
+      "explanation": "§8.1.5 çıkarılan kondensatın numune ve nem hesabına dahil edilmesini, yeni eklenen 50 mL reaktifin hesaba alınmasını ister. Başlangıç/ekleme hacimleri net su artışından ayrılır.",
+      "source": "W11:7 — §8.1.5"
+    },
+    {
+      "id": "q210",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948-1’in genel kaçak sınırı yalnız bilgi amaçlı Ek B’de mi bulunur?",
+      "choices": [
+        "Hayır; ana metin §7.2(c) normal akışın <%5’ini ister.",
+        "Evet; ana metin hiç kaçak testi istemez.",
+        "Bütün trenlerde tek sınır 0,57 L/dk’dır.",
+        "Yalnız laboratuvara teslimden sonra test yapılır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Genel madde her örnekleme öncesi/sonrası testi verir. Ek B’nin farklı basınç ve mutlak debi örnekleri ana şartı ortadan kaldırmaz; hat değişiminde de kontrol vardır.",
+      "source": "D25:20,25 — §7.2(c), §9.3.4.2"
+    },
+    {
+      "id": "q211",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948-1’de önerilen 4 m³ numune hacmi nasıl yorumlanır?",
+      "choices": [
+        "Tayin sınırına ulaşmaya yönelik öneridir; her koşul için zorunlu hacim değildir.",
+        "Her ölçüm mutlaka tam 4 m³’te durur.",
+        "İmpinger başlangıç sıvı hacmidir.",
+        "Seyreltme havasının tek başına hacmidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "§7.2 notu laboratuvar LOQ’sunu sağlamaya yönelik hacim önerir. Gerçek hedef, analitik yeterlilik ve gaz referans koşullarıyla planlanır; sayıyı bağlamından çıkarıp sabit çekişe çevirmemek gerekir.",
+      "source": "D25:20 — §7.2 not 1"
+    },
+    {
+      "id": "q212",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948-1’de her işaretli örnekleme standardı için genel geri kazanım koşulu nedir?",
+      "choices": [
+        "İlgili ekstraksiyon standardına göre >%50",
+        "Her zaman tam %100",
+        "Yalnız bütün standartların toplamı >%10",
+        "Örnekleme standardı hiç ölçülmez."
+      ],
+      "correctIndex": 0,
+      "explanation": "§7.2(k) her örnekleme standardını ayrı değerlendirir. Bu saha standardı geri kazanımı, EN1948-2/3’teki bütün ekstraksiyon ve analiz kabul şartlarının tek başına yerine geçmez.",
+      "source": "D25:21 — §7.2(k)"
+    },
+    {
+      "id": "q213",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948-1 Ek B.7 soğutulmuş prob örneğinin başlangıç sıvıları hangisidir?",
+      "choices": [
+        "Kondensat kabında 200 mL saf su, ayrı bubblerde 200 mL etilen glikol",
+        "Her iki şişede 150 mL dietilen glikol/su 1:2",
+        "İki şişede 100 mL 0,1 N NaOH",
+        "Her iki şişe tamamen boş"
+      ],
+      "correctIndex": 0,
+      "explanation": "B.7.5 iki kabı ayrı tarif eder. Filtre/yoğuşturucu Ek B.2’nin dietilen glikol/su karışımı aynı kimyasal ve aynı varyant değildir; başlangıç dolumu ile kap kapasitesi de ayrı büyüklüklerdir.",
+      "source": "D25:50-51 — B.7.1, B.7.5"
+    },
+    {
+      "id": "q214",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948-1 Ek B.7’de partikül filtresi nerede bulunur?",
+      "choices": [
+        "İki PU köpük arasında, son adsorpsiyondan önce",
+        "Her durumda 125 °C’lik prob önünde",
+        "Yalnız sayaçtan sonra",
+        "Filtre hiç yoktur."
+      ],
+      "correctIndex": 0,
+      "explanation": "Soğutulmuş prob yönteminde §7.6 son tutma kademesi önünde filtre ister. B.7 örneği PU→filtre→PU modülünü gösterir; ısıtılmış ön filtreli başka varyantın sırası aktarılmaz.",
+      "source": "D25:22,50-52 — §7.6; B.7"
+    },
+    {
+      "id": "q215",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948-1 Ek B.7 prob geri kazanımı için verilen yaklaşık çözücü hacimleri nedir?",
+      "choices": [
+        "400 mL aseton, ardından 400 mL toluen",
+        "100 mL su, ardından 100 mL asit",
+        "Her yöntemde 20 mL metanol",
+        "Geri kazanım yıkaması yapılmaz."
+      ],
+      "correctIndex": 0,
+      "explanation": "B.7.9 bu soğutulmuş prob işletim örneğine ait miktarı verir ve yıkamalar kondensat kabında toplanır. Aynı miktarlar bütün dioksin veya PAH trenlerine evrensel atanmaz.",
+      "source": "D25:51-52 — B.7.9"
+    },
+    {
+      "id": "q216",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948 seyreltme yönteminde temiz hava doğrulama kademesi ne zaman değiştirilir?",
+      "choices": [
+        "Her ölçümden sonra; sonuç ELV’yi aşarsa analiz için saklanır.",
+        "Yalnız 100 m³’te; bütün yöntemler aynıdır.",
+        "Her zaman numuneye dökülür.",
+        "Saha blankına hiçbir zaman katılmaz."
+      ],
+      "correctIndex": 0,
+      "explanation": "§7.5(c–d) değiştirme/saklama ve koşullu analiz ister; saha blankı doğrulama kademesini de içerir. PAH Yöntem A’daki 100 m³ temiz hava bakım kuralıyla aynı sıklık değildir.",
+      "source": "D25:22 — §7.5"
+    },
+    {
+      "id": "q217",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948 Ek B.5/B.6’nın 1,5–4 m³/saat aralığı hangi gaz payına aittir?",
+      "choices": [
+        "İzokinetik alınan baca gazı payına",
+        "Toplam seyreltilmiş karışıma koşulsuz",
+        "Yalnız temiz hava girişine",
+        "İmpinger sıvısının dolaşım debisine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aralık 25–66,67 L/dk baca gazıdır; temiz hava eklenince toplam karışım daha büyüktür. İki debinin sıcaklık/basınç bazlarını eşitlemeden fark veya hacim hesabı yapılmaz.",
+      "source": "D25:44,48 — B.5.1/B.6.2"
+    },
+    {
+      "id": "q218",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "Dioksin / furan"
+      ],
+      "standards": [
+        "TS EN 1948-1"
+      ],
+      "prompt": "EN1948 seyreltme treni ile fazla çıkışlı VOC seyreltme treni aynı topoloji midir?",
+      "choices": [
+        "Hayır; bu EN1948 örneğinde iki giriş tek toplam karışım çıkışında birleşir.",
+        "Evet; bütün yöntemlerde mutlaka fazla çıkış vardır.",
+        "Evet; her temiz hava hattı numune çıkışıdır.",
+        "Hayır; EN1948’de filtre gerekmez."
+      ],
+      "correctIndex": 0,
+      "explanation": "Toplam akış ölçümü bu EN1948 örneğinde karışımın tamamını izler. CEN/TS13649’daki fazla karışım çıkışlı düzen ise tüp kolunun toplam karışımı temsil etmediği ayrı bir topolojidir.",
+      "source": "D25:44-49 — Şekil B.6/B.8; L05:22 — Ek A.2.1"
+    },
+    {
+      "id": "q219",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "PAH"
+      ],
+      "standards": [
+        "TS ISO 11338 / ilgili PAH saha uygulamaları"
+      ],
+      "prompt": "ISO11338-1 §4.2(j) genel ekstraksiyon süresini nasıl belirtir?",
+      "choices": [
+        "1 hafta içinde, tercihen 24 saat içinde",
+        "Her durumda koşulsuz 1 ay",
+        "Numune alımından tam 7 ay sonra",
+        "Yalnız ekstrakt analizinden sonra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Genel Part1 maddesi karanlıkta −7 °C saklama ile bu süreyi birlikte verir. Part2’nin farklı koruma seçenekleri tek başına otomatik süre uzatma izni sayılmaz; ortak yazılı plan gerekir.",
+      "source": "D27:9 — §4.2(j)"
+    },
+    {
+      "id": "q220",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "PAH"
+      ],
+      "standards": [
+        "TS ISO 11338 / ilgili PAH saha uygulamaları"
+      ],
+      "prompt": "PAH Yöntem A’da 2–3 halkalı uçucu bileşikler raporlanacaksa hangi kademe gerekir?",
+      "choices": [
+        "Parafinli cam elyaf filtreden sonra uygun katı adsorban",
+        "Yalnız boş bir sayaç",
+        "Yalnız filtre sıcaklığını 180 °C’ye çıkarmak",
+        "Bütün filtreleri çıkarıp gazı atmak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parafin emdirilmiş filtre esasen 4–7 halkalı bileşikleri toplar. Daha uçucu hedeflerin gaz fazında tutulması için §5.2(b) adsorban ister; hedef liste donanımı belirler.",
+      "source": "D27:10-11 — §5.1–5.2"
+    },
+    {
+      "id": "q221",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "PAH"
+      ],
+      "standards": [
+        "TS ISO 11338 / ilgili PAH saha uygulamaları"
+      ],
+      "prompt": "PAH Yöntem A’nın temiz hava filtresi/adsorban değişim eşiği nedir?",
+      "choices": [
+        "100 m³ hava geçişi",
+        "Her zaman 15 mL sıvı",
+        "Yalnız baca çapı 100 mm olunca",
+        "Numune filtresi 125 °C’ye ulaşınca"
+      ],
+      "correctIndex": 0,
+      "explanation": "§5.2(c)/§5.3.2 seyreltme havası temizleme ünitesinin hava hacmi üzerinden değişimini belirtir. Bu eşik ne numunenin hedef baca hacmi ne de EN1948’in her ölçümde değişen doğrulama kademesidir.",
+      "source": "D27:11-12 — §5.2(c), §5.3.2"
+    },
+    {
+      "id": "q222",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "PAH"
+      ],
+      "standards": [
+        "TS ISO 11338 / ilgili PAH saha uygulamaları"
+      ],
+      "prompt": "PAH Yöntem A’da manuel debi kontrolünün belirtilen sıklığı nedir?",
+      "choices": [
+        "En az her 10 dakikada bir",
+        "Yalnız ayda bir",
+        "Her durumda yalnız ölçüm sonunda",
+        "Tek anlık baca sıcaklığı yeterlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "§5.3.1 manuel kontrol için en az 10 dk aralığı belirtir; otomatik sistemde 1 s değerlendirme tarif edilir. Ayar ve kayıt sıklıkları seçili otomasyon düzeyine göre korunur.",
+      "source": "D27:11-12 — §5.3"
+    },
+    {
+      "id": "q223",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "PAH"
+      ],
+      "standards": [
+        "TS ISO 11338 / ilgili PAH saha uygulamaları"
+      ],
+      "prompt": "PAH Yöntem C ile EN1948 soğutulmuş prob genel gaz sıcaklık sınırları aynı mıdır?",
+      "choices": [
+        "Hayır; PAH C <40 °C, EN1948 soğutulmuş prob <20 °C tarif eder.",
+        "Evet; ikisi de mutlaka 125 °C",
+        "Evet; ikisi de oda sıcaklığına bağlı sınırsızdır.",
+        "Hayır; PAH C hiç soğutulmaz."
+      ],
+      "correctIndex": 0,
+      "explanation": "Benzer cihaz görünümü yöntem koşullarının aynı olduğunu göstermez. Sınırlar prob sonrası gaz içindir; numune saklama sıcaklığı ve ısıtılmış filtreli diğer yöntemler ayrı değerlendirilir.",
+      "source": "D27:15-17 — §7; D25:16 — §5.1.4"
+    },
+    {
+      "id": "q224",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "PAH"
+      ],
+      "standards": [
+        "TS ISO 11338 / ilgili PAH saha uygulamaları"
+      ],
+      "prompt": "PAH Yöntem C’de prob çıkışından adsorpsiyona hortum bağlantı kullanılır mı?",
+      "choices": [
+        "Hayır; §7.3.1 cam bağlantı tarif eder ve hortumu yasaklar.",
+        "Evet; bütün plastik hortumlar eşdeğerdir.",
+        "Yalnız rengi siyahsa kullanılır.",
+        "Bağlantı malzemesinin hiçbir önemi yoktur."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hedef PAH kaybı/bulaşması ve yüzey geri kazanımı açısından malzeme önemlidir. Aynı düzenin pompa sonrasındaki yardımcı bağlantılarıyla numuneye temas eden ön bağlantılar birbirine karıştırılmaz.",
+      "source": "D27:16 — §7.3.1"
+    },
+    {
+      "id": "q225",
+      "topic": "Tren varyantları — kaynak karşılaştırması",
+      "scope": "Emisyon",
+      "parameters": [
+        "PAH"
+      ],
+      "standards": [
+        "TS ISO 11338 / ilgili PAH saha uygulamaları"
+      ],
+      "prompt": "PAH Yöntem A’daki yaklaşık 1,5 saat ifadesi Yöntem C’ye de zorunlu mudur?",
+      "choices": [
+        "Hayır; A için tipik yeterli toplama örneğidir.",
+        "Evet; bütün PAH trenleri tam 90 dk",
+        "Evet; süre dolunca hacme bakılmaz.",
+        "Hayır; C’de hiç süre kaydı tutulmaz."
+      ],
+      "correctIndex": 0,
+      "explanation": "§5.1 tipik toplama süresi/hacmini örnekler. Yöntem C kendi cihaz debisi, hedef bileşik/tayin sınırı ve proses temsil gereksinimiyle planlanır; tipik sayı evrensel minimum değildir.",
+      "source": "D27:10,15-17 — §5.1, §7"
     }
   ]
 }

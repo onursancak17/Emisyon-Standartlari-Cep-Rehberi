@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-30",
   "notice": "Geliştirme sürümü: şema kontrolü, tam yöntem onayı ve güncel yürürlük kontrolü aynı şey değildir. Arşiv kaynaklı bilgi güncel metotla eşleştirilmeden sahada tek başına talimat sayılmaz.",
   "profiles": [
     {
@@ -179,7 +179,7 @@
       "parameter": "Klor / halojenler",
       "method": "EPA Method 26A",
       "sourceVersion": "EMC 14.01.2019 nüshası / arşiv D06 başlığı 07.10.2020",
-      "variant": "Hidrojen halojenürler ve halojenler; kondensat şişesi isteğe bağlı",
+      "variant": "Siklonsuz — doymamış gaz; ilk kondensat impingeri isteğe bağlı",
       "sources": [
         "W11:1-10,12",
         "D09:7-10,22-23"
@@ -190,7 +190,7 @@
           "id": "probe",
           "kind": "probe",
           "label": "Nozül ve prob",
-          "content": "Metoda uygun malzeme / sıcaklık",
+          "content": "Cam/kuvars nozül, metal olmayan iç prob; 120–134 °C",
           "amount": "",
           "optional": false
         },
@@ -198,7 +198,7 @@
           "id": "filter",
           "kind": "filter",
           "label": "Filtre",
-          "content": "Metoda uygun filtre tutucu",
+          "content": "PTFE mat; PTFE destek ve uygun sızdırmaz conta; 120–134 °C",
           "amount": "",
           "optional": false
         },
@@ -284,7 +284,7 @@
             "İsteğe bağlı ilk kondensat şişesi kısaltılmış giriş boruludur; asit şişeleri standart, alkali ve silika şişeleri modifiye Greenburg–Smith tipindedir.",
             "Prob/filtre bölümünü 120–134 °C aralığında tut; uygun alt mevzuat veya onaylı istisnayı ayrıca kontrol et.",
             "Nozül/prob numuneye temasında cam/kuvars kullan; metal iç prob kullanma. Baca >210 °C ise tek parça cam nozül/iç prob düzeni gerekir (§6.1.1).",
-            "Doymuş nemli gazda siklon §6.1.4’e göre gerekir; damlacığa karşı diğer durumlarda da önerilir. Bu kartın düz çizimi siklonsuz seçenektir, doymuş kaynağa aynen atanmaz.",
+            "Doymuş nemli gazda siklon §6.1.4’e göre gerekir; damlacığa karşı diğer durumlarda da önerilir. Bu kart siklonsuzdur; doymuş kaynakta ayrı siklonlu varyant seçilir.",
             "Cam/kuvars nozül ve metal olmayan iç prob kullanılır. Baca >210 °C ise tek parça cam nozül/iç prob gerekir; filtrede kuvars alternatifini §7.1.1 ile değerlendir. Yeni PTFE’den HF çıkışı hedef florür ölçümünü etkileyebilir."
           ]
         },
@@ -309,7 +309,10 @@
             "Kondensat + asit şişelerini hidrojen halojenür fraksiyonu olarak; alkali şişeleri halojen fraksiyonu olarak ayrı geri kazan. Asit ve alkali fraksiyonları birleştirme.",
             "Kap 3: kondensat + asit şişeleri ve filtre arkasından asit şişelerine kadar bağlantıların su yıkaması. Kap 4: iki alkali şişe ve kendi bağlantılarının su yıkaması. Nem için dolum öncesi/sonrası hacim veya kütleyi yıkamadan önce belirle.",
             "§8.2.4 alkali fraksiyonuna sodyum tiyosülfat: 25 mg × beklenen halojen (ppm) × örneklenen kuru standart gaz hacmi (dscm). Beklenen derişim ve kaynak referansındaki gerçek hacim olmadan sabit mg atanmaz.",
-            "Alkali reaktif blankına numuneyle aynı oranda tiyosülfat ekle. Asit, alkali, su ve gerekiyorsa aseton blanklarını ayrı tut; partikül isteniyorsa filtre/ön yıkama ayrı kaplardır."
+            "Alkali reaktif blankına numuneyle aynı oranda tiyosülfat ekle. Asit, alkali, su ve gerekiyorsa aseton blanklarını ayrı tut; partikül isteniyorsa filtre/ön yıkama ayrı kaplardır.",
+            "§8.1.6 başlığı “Optional” olsa da işlem koşulu açıktır: siklon kullanılmışsa veya filtreden görünür sıvı kalmışsa şartlandırılmış ortam havasıyla kurutma uygulanır. 120–134 °C’de düşük debi; ilk 30 dk sonunda kontrol, sıvı varsa 15’er dk tekrar. Siklon tamamen kuruyana kadar sürdür. Bu süre baca örnekleme süresine/hacmine eklenmez.",
+            "Kurutma örneğindeki ΔH=1 inH₂O ≈249 Pa bir orifis basınç farkıdır; 1 L/dk debi değildir. Şartlandırma tüpünde yaklaşık 150 g taze 8–20 mesh NaOH kaplı silika veya eşdeğeri; iki uçta ≥1 cm uygun elyaf tutulur (§6.1.8).",
+            "İsteğe bağlı kondensat impingeri ölçüm sırasında dolarsa çıkarılan sıvıyı sakla; yeniden eklenen 50 mL 0,1 N H₂SO₄’ü nem bilançosunda ayrıca kaydet. Sökmeden önce kaçak kontrolü yap (§8.1.5)."
           ]
         },
         {
@@ -330,7 +333,7 @@
         }
       ],
       "gaps": [
-        "Siklonlu doymuş kaynak varyantının ayrı çizimi bu kartta yoktur; doymuş gazda düz çizim aynen uygulanmaz. Hedef halojenler, potansiyel HBr/Cl₂ girişimi ve laboratuvarın sıcaklık/analit kararlılık planı tamamlanmalıdır."
+        "Doymuş gazda ayrı siklonlu kartı seç. Hedef halojenler, HBr/Cl₂ girişimi ve laboratuvarın sıcaklık/analit kararlılık planı tamamlanmalıdır."
       ],
       "evidence": [
         {
@@ -347,6 +350,13 @@
             "W11:10,12"
           ],
           "clause": "§12.1, §13.2"
+        },
+        {
+          "field": "Koşullu kurutma / nem bilançosu",
+          "references": [
+            "W11:4,6-8"
+          ],
+          "clause": "§6.1.8, §8.1.3–6"
         }
       ],
       "sourceDetails": [
@@ -1248,6 +1258,7 @@
         {
           "title": "Saklama ve taşıma",
           "items": [
+            "ISO 11338-1 §4.2(j): numune karanlıkta −7 °C; ekstraksiyon 1 hafta içinde, tercihen 24 saat içinde. Part 2’nin 0–4 °C / 1 hafta ve ≤−15 °C / 1 ay seçenekleri farklı metinlerdir; uzun seçeneği otomatik süre uzatma sayma, iki bölümün birlikte karşılandığı yazılı planı kullan.",
             "Part1 §6.3.3 B saha geri kazanımında filtre, adsorban ve ilgili fraksiyonlar için karanlıkta −7 °C belirtir; bu değer kaynak görüntüsünden kontrol edildi.",
             "Part2 §6.1.4.1 (HPLC) ve §6.2.4.1 (GC-MS): kapalı/ışıktan korunmuş ham numune 0–4 °C’deyse alım bitiminden itibaren 1 hafta içinde EKSTRAKSİYON; −15 °C veya altındaysa 1 ay içinde ekstraksiyon. Bu süreler doğrudan analiz son tarihi değildir.",
             "Part2 kondensatın HCl ile yaklaşık pH2’ye asitlenmesini ve bu durumda en çok 14 gün saklamayı tarif eder. Bu koruma PAH kondensatı içindir; başka parametrelerin koruma işlemi diye genellenmez.",
@@ -1284,6 +1295,13 @@
             "D28:10-11,14-18"
           ],
           "clause": "Part2 §6.1.4, §6.1.7; §6.2.4"
+        },
+        {
+          "field": "Genel ekstraksiyon süresi",
+          "references": [
+            "D27:9"
+          ],
+          "clause": "§4.2(j): 1 hafta, tercihen 24 saat"
         }
       ],
       "sourceDetails": [
@@ -1306,12 +1324,12 @@
       "scope": "Emisyon",
       "parameter": "Dioksin / furan",
       "method": "EN 1948-1",
-      "sourceVersion": "2006",
+      "sourceVersion": "EN 1948-1:2006 — eldeki nüsha DS/EN, TS kabulü ayrı eşleştirilir",
       "variant": "Ek B.4 — XAD-2 kondensat kabından önce; akış bölünmesiz",
       "sources": [
         "D25:15,20-26,41-43"
       ],
-      "reviewState": "train_checked",
+      "reviewState": "sections_checked",
       "train": [
         {
           "id": "probe",
@@ -1377,7 +1395,7 @@
         },
         {
           "label": "Toplam çekiş hacmi",
-          "value": "Hedef derişim / tayin sınırı / geçerli metot planı."
+          "value": "§7.2 notunda tayin sınırı için en az 4 m³ baca gazı numunesi önerilir; koşulsuz minimum değildir. LOQᵢ≤0,5 pg/m³ / I-TEFᵢ hedefi, gerçek laboratuvar kapasitesi ve gaz referansı ile planla."
         },
         {
           "label": "Sıcaklık",
@@ -1385,7 +1403,7 @@
         },
         {
           "label": "Ölçüm süresi",
-          "value": "İlgili mevzuat ve örnekleme planıyla doğrulanacak; bu kartta sabit süre atanmadı."
+          "value": "Mevzuat/ölçüm planı belirler. §7.2 notunda tarihli 2000/76/EC atfı 6–8 saat, standart validasyonu 6 saattir; bu atıf güncel Türkiye mevzuatı yerine geçirilmez."
         }
       ],
       "phases": [
@@ -1394,20 +1412,27 @@
           "items": [
             "Bu çizim akış bölünmesi olmayan filtre–yoğuşturucu–katı adsorban varyantıdır; diğer metotların impinger sayısını buraya aktarma.",
             "Adsorban miktarını, boyutunu ve yakalama verimini ekipmanın doğrulanmış düzeneği ve hedef bileşiklere göre belirle.",
-            "Filtre ve/veya adsorbana ¹³C₁₂ işaretli örnekleme standardı ekleme ve geri kazanım koşullarını §7.2’ye göre planla."
+            "Filtre ve/veya adsorbana ¹³C₁₂ işaretli örnekleme standardı ekleme ve geri kazanım koşullarını §7.2’ye göre planla.",
+            "Numuneye temas eden yüzeyler son adsorpsiyon kademesine kadar cam/kuvars/titanyum; sızdırmazlık elemanları PTFE, bağlantıda gres yok (§6.2, §9.3.3).",
+            "Filtre verimi: en büyük planlı debide >%99,5 @0,3 µm veya %99,9 @0,6 µm. Her tasarım için son tutma kademesini çiftleyerek ayrı validasyon: orijinal trende toplam I-TEQ’nun >%90’ı bulunmalı; kampanyada adsorber sıcaklığı validasyondaki ortalamayı aşmamalı (§7.1).",
+            "§7.2 Tablo 1: 10 m³ kuru baca gazı ve 0,1 ng I-TEQ/m³ hedefi için ¹³C₁₂-PeCDF 400 pg, HxCDF 400 pg, HpCDF 800 pg; örnekleme standart çözeltisi ≥100 µL ve %4 tetradekan keeper. Beklenen kütle çok farklıysa miktar uyarlanır; değiştirilen işaretli parça yeniden işaretlenip toplam ekleme kaydedilir.",
+            "Her örnekleme standardının geri kazanımı ilgili ekstraksiyon standardına göre >%50 olmalı (§7.2(k)). Bu örnekleme standardı şartı, EN 1948-2/3’teki tüm analitik kabul koşullarının yerine geçmez."
           ]
         },
         {
           "title": "Kaçak kontrolü",
           "items": [
-            "Genel §9.3.3 EN 13284-1 bağlantısı ile kurulum testi; hat değişiminde ve sonda tekrar. Ek B.4 örneği 50 kPa vakumda <0,03 m³/saat =0,5 L/dk verir; bilgi amaçlı örnek genel normatif kabulün yerine geçirilmez."
+            "§7.2(c): her örnekleme öncesi ve sonrası nozül kapalıyken, örnekleme sırasında kullanılan en düşük basınca boşalt; kaçak debisi normal örnekleme debisinin <%5’i olmalıdır. §9.3.4.2 örnekleme hattı/ekseni değişiminde de kaçak testi ister. Vakum, kaçak debisi ve kabulü kaydet.",
+            "Ek B işletim örneklerinin ek test ayrıntıları ana metindeki <%5 koşulunun yerine geçirilmez. Kaçak testi basıncı/debisi ile izokinetik ayar ayrı kontrol edilir.",
+            "Ek B.4 ayrıca atmosferin 50 kPa altında <0,03 m³/saat =0,5 L/dk örneğini verir; genel <%5 koşulu da sağlanır."
           ]
         },
         {
           "title": "Örnekleme",
           "items": [
             "İzokinetik koşulları ve yoğuşturucu çıkışını izle. Akış bölücü kullanılan düzenek bu çizimde yoktur; yan kol debisi ana kol debisi yerine kullanılamaz.",
-            "En az 15 dakikada bir baca hızı/sıcaklığı, çekiş, filtre ve adsorban sıcaklığı kaydı; örnekleme boyunca O₂ kaydı (§9.3.4)."
+            "En az 15 dakikada bir baca hızı/sıcaklığı, çekiş, filtre ve adsorban sıcaklığı kaydı; örnekleme boyunca O₂ kaydı (§9.3.4).",
+            "Ek B.4 manuel örnekte okumalar her 10 dk alınır; ana metnin ≥15 dk kaydı bu varyantın daha sık kaydını kaldırmaz. B.4.1 çiy–120 °C, B.4.8 çiy+10 ve <125 °C yazar; bu farklı ifadeler planla birlikte değerlendirilir."
           ]
         },
         {
@@ -1415,13 +1440,16 @@
           "items": [
             "Filtre, adsorban, kondensat ve numuneye temas etmiş yüzeylerin yıkamaları numune bütünlüğüne dahildir; fraksiyonları seçilen yönteme göre etiketle.",
             "Saha blankı ölçüm serisinden önce aynı yerde kurulur; prob bacaya sokulmaz, gaz çekilmez, kaçak testi yapılır (§7.3).",
-            "Ek B.4: probu toluenle yıka; filtre/reçine kartuşlarını kapat; kondensatı ayrı koru. Kalan cam toluen yıkamalarını prob yıkamasına birleştir. Bu reçete, başka bir varyantın aseton/su yıkaması değildir."
+            "Ek B.4: probu toluenle yıka; filtre/reçine kartuşlarını kapat; kondensatı ayrı koru. Kalan cam toluen yıkamalarını prob yıkamasına birleştir. Bu reçete, başka bir varyantın aseton/su yıkaması değildir.",
+            "Seri öncesi saha blankı aynı yerde kurulur; prob bacaya sokulmaz, gaz çekilmez, kaçak testi ve söküm yapılır. Blank aynı numune gaz hacmine göre ≤%10 ELV; sonuçtan çıkarılmaz, ölçülen sonuç blanktan küçükse ≤blank raporlanır (§7.3).",
+            "Sahada tekrar kullanılan numuneye temas eden yüzeylerin temizlik sonrası son yıkaması saklanır; takip eden numune ELV’yi aşarsa analiz edilir. Aynı proses/aynı prosedürün kampanya koşulları sağlanmadan tek blank bütün farklı işlere genellenmez."
           ]
         },
         {
           "title": "Saklama ve taşıma",
           "items": [
-            "Arşiv EN 1948-1:2006 §9.3.5.2: karanlıkta, oda sıcaklığını (yaklaşık 25 °C) aşmadan sakla; tüm kaplar için teslim zinciri tut."
+            "§9.3.5.2: karanlıkta, yaklaşık 25 °C oda sıcaklığını aşmadan; bütün numune kapları için teslim zinciri. Bulaşmayı önleyen, alüminyum astarlı vidalı kapak önerilir; cam/folyo ve temiz kutu seçili fraksiyona göre kullanılır.",
+            "İncelenen Part 1 numune saklama maddesi sayısal genel azami analiz/ekstraksiyon süresi vermez. EN 1948-2/3 ve laboratuvarın onaylı kabul planıyla süreyi eşleştir; PAH’ın −7 °C veya 1 haftası dioksine aktarılmaz."
           ]
         },
         {
@@ -1437,12 +1465,20 @@
         "Bu kartın doğrulaması şema ve belirtilen kaynak maddeleriyle sınırlıdır; tam yöntem yeterlilik incelemesi sürüyor.",
         "Kaynak sürümünün güncel yürürlük durumu ve laboratuvarın onaylı uygulaması ayrıca kontrol edilmeli."
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "field": "Genel minimumlar / blank / işaretli standart / saklama",
+          "references": [
+            "D25:18-26"
+          ],
+          "clause": "§6.2, §7.1–7.6, Tablo 1, §9.3.3–5"
+        }
+      ],
       "sourceDetails": [
         {
           "reference": "D25:15,20-26,41-43",
-          "title": "TS EN 1948 1.pdf",
-          "edition": "",
+          "title": "DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı",
+          "edition": "DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.",
           "url": ""
         }
       ]
@@ -3197,6 +3233,7 @@
         {
           "title": "Saklama ve taşıma",
           "items": [
+            "ISO 11338-1 §4.2(j): numune karanlıkta −7 °C; ekstraksiyon 1 hafta içinde, tercihen 24 saat içinde. Part 2’nin 0–4 °C / 1 hafta ve ≤−15 °C / 1 ay seçenekleri farklı metinlerdir; uzun seçeneği otomatik süre uzatma sayma, iki bölümün birlikte karşılandığı yazılı planı kullan.",
             "Part1 §6.3.3 B saha geri kazanımında filtre, adsorban ve ilgili fraksiyonlar için karanlıkta −7 °C belirtir; bu değer kaynak görüntüsünden kontrol edildi.",
             "Part2 §6.1.4.1 (HPLC) ve §6.2.4.1 (GC-MS): kapalı/ışıktan korunmuş ham numune 0–4 °C’deyse alım bitiminden itibaren 1 hafta içinde EKSTRAKSİYON; −15 °C veya altındaysa 1 ay içinde ekstraksiyon. Bu süreler doğrudan analiz son tarihi değildir.",
             "Part2 kondensatın HCl ile yaklaşık pH2’ye asitlenmesini ve bu durumda en çok 14 gün saklamayı tarif eder. Bu koruma PAH kondensatı içindir; başka parametrelerin koruma işlemi diye genellenmez.",
@@ -3240,6 +3277,13 @@
             "D28:10-11,14-18"
           ],
           "clause": "Part2 §6.1.4, §6.1.7; §6.2.4"
+        },
+        {
+          "field": "Genel ekstraksiyon süresi",
+          "references": [
+            "D27:9"
+          ],
+          "clause": "§4.2(j): 1 hafta, tercihen 24 saat"
         }
       ],
       "diagram": {
@@ -4984,7 +5028,7 @@
       "scope": "Emisyon",
       "parameter": "Dioksin / furan",
       "method": "EN 1948-1",
-      "sourceVersion": "2006",
+      "sourceVersion": "EN 1948-1:2006 — eldeki nüsha DS/EN, TS kabulü ayrı eşleştirilir",
       "variant": "Ek B.2 — iki sıvı bubbler; akış bölünmesiz",
       "sources": [
         "D25:15-26,32-38"
@@ -5063,7 +5107,7 @@
         },
         {
           "label": "Toplam çekiş hacmi",
-          "value": "Tayin sınırı ve mevzuat hedefinden planla; ana/yan hacimleri, DGM koşulları ve kuru standart baz ayrı tutulur."
+          "value": "§7.2 notunda tayin sınırı için en az 4 m³ baca gazı numunesi önerilir; koşulsuz minimum değildir. LOQᵢ≤0,5 pg/m³ / I-TEFᵢ hedefi, gerçek laboratuvar kapasitesi ve gaz referansı ile planla."
         },
         {
           "label": "Sıcaklık",
@@ -5071,7 +5115,7 @@
         },
         {
           "label": "Ölçüm süresi",
-          "value": "İlgili mevzuat ve plan belirler. Ek B validasyonunun 6 saati bütün uygulamalara otomatik atanmaz."
+          "value": "Mevzuat/ölçüm planı belirler. §7.2 notunda tarihli 2000/76/EC atfı 6–8 saat, standart validasyonu 6 saattir; bu atıf güncel Türkiye mevzuatı yerine geçirilmez."
         }
       ],
       "phases": [
@@ -5079,13 +5123,18 @@
           "title": "Hazırlık",
           "items": [
             "Ek B bilgi amaçlı işletim örnekleridir; ana metnin minimum şartları ayrıca sağlanmalıdır. Validasyonlarda kullanılan 6 saat, bütün mevzuata evrensel süre atanması değildir.",
-            "Ek B.2: iki adet 0,5 L kabın her birinde 150 mL dietilen glikol/su (1:2 hacim/hacim). HPLC saflığı ve ön temizlik/blank şartlarını uygula. Başlangıç dolumu 150 mL, şişe kapasitesi 500 mL’dir."
+            "Ek B.2: iki adet 0,5 L kabın her birinde 150 mL dietilen glikol/su (1:2 hacim/hacim). HPLC saflığı ve ön temizlik/blank şartlarını uygula. Başlangıç dolumu 150 mL, şişe kapasitesi 500 mL’dir.",
+            "Numuneye temas eden yüzeyler son adsorpsiyon kademesine kadar cam/kuvars/titanyum; sızdırmazlık elemanları PTFE, bağlantıda gres yok (§6.2, §9.3.3).",
+            "Filtre verimi: en büyük planlı debide >%99,5 @0,3 µm veya %99,9 @0,6 µm. Her tasarım için son tutma kademesini çiftleyerek ayrı validasyon: orijinal trende toplam I-TEQ’nun >%90’ı bulunmalı; kampanyada adsorber sıcaklığı validasyondaki ortalamayı aşmamalı (§7.1).",
+            "§7.2 Tablo 1: 10 m³ kuru baca gazı ve 0,1 ng I-TEQ/m³ hedefi için ¹³C₁₂-PeCDF 400 pg, HxCDF 400 pg, HpCDF 800 pg; örnekleme standart çözeltisi ≥100 µL ve %4 tetradekan keeper. Beklenen kütle çok farklıysa miktar uyarlanır; değiştirilen işaretli parça yeniden işaretlenip toplam ekleme kaydedilir.",
+            "Her örnekleme standardının geri kazanımı ilgili ekstraksiyon standardına göre >%50 olmalı (§7.2(k)). Bu örnekleme standardı şartı, EN 1948-2/3’teki tüm analitik kabul koşullarının yerine geçmez."
           ]
         },
         {
           "title": "Kaçak kontrolü",
           "items": [
-            "Genel §9.3.3 EN 13284-1 bağlantısını ve geçerli uygulama planını kullan. Hat değişiminde ve ölçüm sonunda kaçak testi gerekir. Ek B.2 otomatik debi kontrolüyle sızdırmazlığın doğrulanmasını anlatır."
+            "§7.2(c): her örnekleme öncesi ve sonrası nozül kapalıyken, örnekleme sırasında kullanılan en düşük basınca boşalt; kaçak debisi normal örnekleme debisinin <%5’i olmalıdır. §9.3.4.2 örnekleme hattı/ekseni değişiminde de kaçak testi ister. Vakum, kaçak debisi ve kabulü kaydet.",
+            "Ek B işletim örneklerinin ek test ayrıntıları ana metindeki <%5 koşulunun yerine geçirilmez. Kaçak testi basıncı/debisi ile izokinetik ayar ayrı kontrol edilir."
           ]
         },
         {
@@ -5098,13 +5147,16 @@
           "title": "Geri kazanım",
           "items": [
             "Ek B.2: cam ve bağlantıları 100 mL aseton ve 100 mL diklorometanla yıka; bu yıkamalar kondensatla birleşir. Bubbler çözeltilerini temiz cam kaba aktar; şişeleri su, aseton, ardından diklorometanla durula. Filtre tutucusunu kapat. Bu varyantta diklorometan yerine rastgele saf su atanmaz.",
-            "Saha blankı kurulum, kaçak testi ve sökümü içerir; prob bacaya sokulmaz ve gaz çekilmez. Blank ≤%10 ELV; sonuçtan çıkarılmaz. Sahada tekrar kullanılan parçaların son yıkaması saklanır; takip eden örnek sınırı aşarsa analiz edilir (§7.3)."
+            "Saha blankı kurulum, kaçak testi ve sökümü içerir; prob bacaya sokulmaz ve gaz çekilmez. Blank ≤%10 ELV; sonuçtan çıkarılmaz. Sahada tekrar kullanılan parçaların son yıkaması saklanır; takip eden örnek sınırı aşarsa analiz edilir (§7.3).",
+            "Seri öncesi saha blankı aynı yerde kurulur; prob bacaya sokulmaz, gaz çekilmez, kaçak testi ve söküm yapılır. Blank aynı numune gaz hacmine göre ≤%10 ELV; sonuçtan çıkarılmaz, ölçülen sonuç blanktan küçükse ≤blank raporlanır (§7.3).",
+            "Sahada tekrar kullanılan numuneye temas eden yüzeylerin temizlik sonrası son yıkaması saklanır; takip eden numune ELV’yi aşarsa analiz edilir. Aynı proses/aynı prosedürün kampanya koşulları sağlanmadan tek blank bütün farklı işlere genellenmez."
           ]
         },
         {
           "title": "Saklama ve taşıma",
           "items": [
-            "Arşiv EN 1948-1:2006 §9.3.5.2: karanlıkta, oda sıcaklığını (yaklaşık 25 °C) aşmadan sakla; tüm kaplar için teslim zinciri tut."
+            "§9.3.5.2: karanlıkta, yaklaşık 25 °C oda sıcaklığını aşmadan; bütün numune kapları için teslim zinciri. Bulaşmayı önleyen, alüminyum astarlı vidalı kapak önerilir; cam/folyo ve temiz kutu seçili fraksiyona göre kullanılır.",
+            "İncelenen Part 1 numune saklama maddesi sayısal genel azami analiz/ekstraksiyon süresi vermez. EN 1948-2/3 ve laboratuvarın onaylı kabul planıyla süreyi eşleştir; PAH’ın −7 °C veya 1 haftası dioksine aktarılmaz."
           ]
         },
         {
@@ -5133,13 +5185,20 @@
             "D25:25,34,36-37"
           ],
           "clause": "§9.3.5; Ek B.2.9/B.3.9"
+        },
+        {
+          "field": "Genel minimumlar / blank / işaretli standart / saklama",
+          "references": [
+            "D25:18-26"
+          ],
+          "clause": "§6.2, §7.1–7.6, Tablo 1, §9.3.3–5"
         }
       ],
       "sourceDetails": [
         {
           "reference": "D25:15-26,32-38",
-          "title": "TS EN 1948 1.pdf",
-          "edition": "",
+          "title": "DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı",
+          "edition": "DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.",
           "url": ""
         }
       ]
@@ -5149,7 +5208,7 @@
       "scope": "Emisyon",
       "parameter": "Dioksin / furan",
       "method": "EN 1948-1",
-      "sourceVersion": "2006",
+      "sourceVersion": "EN 1948-1:2006 — eldeki nüsha DS/EN, TS kabulü ayrı eşleştirilir",
       "variant": "Ek B.3 — filtre sonrası ana/yan kol; XAD-2",
       "sources": [
         "D25:15-26,32-38"
@@ -5163,7 +5222,7 @@
         },
         {
           "label": "Toplam çekiş hacmi",
-          "value": "Tayin sınırı ve mevzuat hedefinden planla; ana/yan hacimleri, DGM koşulları ve kuru standart baz ayrı tutulur."
+          "value": "§7.2 notunda tayin sınırı için en az 4 m³ baca gazı numunesi önerilir; koşulsuz minimum değildir. LOQᵢ≤0,5 pg/m³ / I-TEFᵢ hedefi, gerçek laboratuvar kapasitesi ve gaz referansı ile planla."
         },
         {
           "label": "Sıcaklık",
@@ -5171,7 +5230,7 @@
         },
         {
           "label": "Ölçüm süresi",
-          "value": "İlgili mevzuat ve plan belirler. Ek B validasyonunun 6 saati bütün uygulamalara otomatik atanmaz."
+          "value": "Mevzuat/ölçüm planı belirler. §7.2 notunda tarihli 2000/76/EC atfı 6–8 saat, standart validasyonu 6 saattir; bu atıf güncel Türkiye mevzuatı yerine geçirilmez."
         }
       ],
       "phases": [
@@ -5179,13 +5238,18 @@
           "title": "Hazırlık",
           "items": [
             "Ek B bilgi amaçlı işletim örnekleridir; ana metnin minimum şartları ayrıca sağlanmalıdır. Validasyonlarda kullanılan 6 saat, bütün mevzuata evrensel süre atanması değildir.",
-            "Ek B.3: filtre çapı 125 mm; ≥30 g temizlenmiş XAD-2. Nozül/prob iç çapı ≥8 mm önerilir. Filtreye örnekleme standardı uygulaması sonrası ≥2 saat bekleme bu varyantın örneğidir."
+            "Ek B.3: filtre çapı 125 mm; ≥30 g temizlenmiş XAD-2. Nozül/prob iç çapı ≥8 mm önerilir. Filtreye örnekleme standardı uygulaması sonrası ≥2 saat bekleme bu varyantın örneğidir.",
+            "Numuneye temas eden yüzeyler son adsorpsiyon kademesine kadar cam/kuvars/titanyum; sızdırmazlık elemanları PTFE, bağlantıda gres yok (§6.2, §9.3.3).",
+            "Filtre verimi: en büyük planlı debide >%99,5 @0,3 µm veya %99,9 @0,6 µm. Her tasarım için son tutma kademesini çiftleyerek ayrı validasyon: orijinal trende toplam I-TEQ’nun >%90’ı bulunmalı; kampanyada adsorber sıcaklığı validasyondaki ortalamayı aşmamalı (§7.1).",
+            "§7.2 Tablo 1: 10 m³ kuru baca gazı ve 0,1 ng I-TEQ/m³ hedefi için ¹³C₁₂-PeCDF 400 pg, HxCDF 400 pg, HpCDF 800 pg; örnekleme standart çözeltisi ≥100 µL ve %4 tetradekan keeper. Beklenen kütle çok farklıysa miktar uyarlanır; değiştirilen işaretli parça yeniden işaretlenip toplam ekleme kaydedilir.",
+            "Her örnekleme standardının geri kazanımı ilgili ekstraksiyon standardına göre >%50 olmalı (§7.2(k)). Bu örnekleme standardı şartı, EN 1948-2/3’teki tüm analitik kabul koşullarının yerine geçmez."
           ]
         },
         {
           "title": "Kaçak kontrolü",
           "items": [
-            "Genel §9.3.3 EN 13284-1 bağlantısını ve geçerli uygulama planını kullan. Hat değişiminde ve ölçüm sonunda kaçak testi gerekir. Ek B.3’teki <%5 normal debi bilgi amaçlı örnektir; genel normatif kaçağı otomatik gevşetmez."
+            "§7.2(c): her örnekleme öncesi ve sonrası nozül kapalıyken, örnekleme sırasında kullanılan en düşük basınca boşalt; kaçak debisi normal örnekleme debisinin <%5’i olmalıdır. §9.3.4.2 örnekleme hattı/ekseni değişiminde de kaçak testi ister. Vakum, kaçak debisi ve kabulü kaydet.",
+            "Ek B işletim örneklerinin ek test ayrıntıları ana metindeki <%5 koşulunun yerine geçirilmez. Kaçak testi basıncı/debisi ile izokinetik ayar ayrı kontrol edilir."
           ]
         },
         {
@@ -5199,13 +5263,16 @@
           "title": "Geri kazanım",
           "items": [
             "Ek B.3: filtre ve XAD kartuşunu kapatıp ışık almayan taşıma kutusuna al; kondensat ayrı kahverengi şişede. Nozül/prob laboratuvarda aseton ardından toluenle, tekrar edilerek yıkanır; uygun kuvars swab filtreye eklenir. Filtre tutucusu yaklaşık 20 mL toluenle iki kez yıkanır ve ekstraksiyon çözücüsüne katılır. Kondensatöre ait aseton/toluen yıkama ile kartuş toluen yıkaması kondensata katılır.",
-            "Saha blankı kurulum, kaçak testi ve sökümü içerir; prob bacaya sokulmaz ve gaz çekilmez. Blank ≤%10 ELV; sonuçtan çıkarılmaz. Sahada tekrar kullanılan parçaların son yıkaması saklanır; takip eden örnek sınırı aşarsa analiz edilir (§7.3)."
+            "Saha blankı kurulum, kaçak testi ve sökümü içerir; prob bacaya sokulmaz ve gaz çekilmez. Blank ≤%10 ELV; sonuçtan çıkarılmaz. Sahada tekrar kullanılan parçaların son yıkaması saklanır; takip eden örnek sınırı aşarsa analiz edilir (§7.3).",
+            "Seri öncesi saha blankı aynı yerde kurulur; prob bacaya sokulmaz, gaz çekilmez, kaçak testi ve söküm yapılır. Blank aynı numune gaz hacmine göre ≤%10 ELV; sonuçtan çıkarılmaz, ölçülen sonuç blanktan küçükse ≤blank raporlanır (§7.3).",
+            "Sahada tekrar kullanılan numuneye temas eden yüzeylerin temizlik sonrası son yıkaması saklanır; takip eden numune ELV’yi aşarsa analiz edilir. Aynı proses/aynı prosedürün kampanya koşulları sağlanmadan tek blank bütün farklı işlere genellenmez."
           ]
         },
         {
           "title": "Saklama ve taşıma",
           "items": [
-            "Arşiv EN 1948-1:2006 §9.3.5.2: karanlıkta, oda sıcaklığını (yaklaşık 25 °C) aşmadan sakla; tüm kaplar için teslim zinciri tut."
+            "§9.3.5.2: karanlıkta, yaklaşık 25 °C oda sıcaklığını aşmadan; bütün numune kapları için teslim zinciri. Bulaşmayı önleyen, alüminyum astarlı vidalı kapak önerilir; cam/folyo ve temiz kutu seçili fraksiyona göre kullanılır.",
+            "İncelenen Part 1 numune saklama maddesi sayısal genel azami analiz/ekstraksiyon süresi vermez. EN 1948-2/3 ve laboratuvarın onaylı kabul planıyla süreyi eşleştir; PAH’ın −7 °C veya 1 haftası dioksine aktarılmaz."
           ]
         },
         {
@@ -5234,6 +5301,13 @@
             "D25:25,34,36-37"
           ],
           "clause": "§9.3.5; Ek B.2.9/B.3.9"
+        },
+        {
+          "field": "Genel minimumlar / blank / işaretli standart / saklama",
+          "references": [
+            "D25:18-26"
+          ],
+          "clause": "§6.2, §7.1–7.6, Tablo 1, §9.3.3–5"
         }
       ],
       "diagram": {
@@ -5330,8 +5404,8 @@
       "sourceDetails": [
         {
           "reference": "D25:15-26,32-38",
-          "title": "TS EN 1948 1.pdf",
-          "edition": "",
+          "title": "DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı",
+          "edition": "DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.",
           "url": ""
         }
       ]
@@ -7266,6 +7340,1193 @@
           "reference": "D30:11-17,21-23,25,36-44",
           "title": "TS ISO 12039.pdf",
           "edition": "ISO 12039:2019 / TS Kasım 2020",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "halogen_epa26a_cyclone",
+      "scope": "Emisyon",
+      "parameter": "Klor / halojenler",
+      "method": "EPA Method 26A",
+      "sourceVersion": "EMC 14.01.2019 nüshası / arşiv D06 başlığı 07.10.2020",
+      "variant": "Siklonlu — doymuş gaz / damlacık tutma; ilk impinger isteğe bağlı",
+      "sources": [
+        "W11:1-10,12",
+        "D09:7-10,22-23"
+      ],
+      "reviewState": "sections_checked",
+      "train": [
+        {
+          "id": "probe",
+          "kind": "probe",
+          "label": "Nozül ve prob",
+          "content": "Cam/kuvars nozül, metal olmayan iç prob; 120–134 °C",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "cyclone",
+          "kind": "cyclone",
+          "label": "Isıtılmış siklon",
+          "content": "Cam veya PTFE; prob ile filtre arasında, ısıtmalı kutuda 120–134 °C; filtre doğrudan çıkışında",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "filter",
+          "kind": "filter",
+          "label": "Filtre",
+          "content": "PTFE mat; PTFE destek ve uygun sızdırmaz conta; 120–134 °C",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "i1",
+          "kind": "impinger",
+          "label": "İmpinger 1",
+          "content": "0,1 N H₂SO₄ / kondensat tutucu",
+          "amount": "50 mL",
+          "optional": true
+        },
+        {
+          "id": "i2",
+          "kind": "impinger",
+          "label": "İmpinger 2",
+          "content": "0,1 N H₂SO₄",
+          "amount": "100 mL",
+          "optional": false
+        },
+        {
+          "id": "i3",
+          "kind": "impinger",
+          "label": "İmpinger 3",
+          "content": "0,1 N H₂SO₄",
+          "amount": "100 mL",
+          "optional": false
+        },
+        {
+          "id": "i4",
+          "kind": "impinger",
+          "label": "İmpinger 4",
+          "content": "0,1 N NaOH",
+          "amount": "100 mL",
+          "optional": false
+        },
+        {
+          "id": "i5",
+          "kind": "impinger",
+          "label": "İmpinger 5",
+          "content": "0,1 N NaOH",
+          "amount": "100 mL",
+          "optional": false
+        },
+        {
+          "id": "i6",
+          "kind": "impinger",
+          "label": "İmpinger 6",
+          "content": "Ön tartımı yapılmış silika jel",
+          "amount": "yaklaşık 200–300 g",
+          "optional": false
+        },
+        {
+          "id": "meter",
+          "kind": "meter",
+          "label": "Çekiş ve hacim ölçümü",
+          "content": "Pompa, DGM ve debi kontrol grubu; iç bağlantı sırası cihaz şemasına göre",
+          "amount": "",
+          "optional": false
+        }
+      ],
+      "limits": [
+        {
+          "label": "Çekiş debisi",
+          "value": "Method 5 bağlantılı izokinetik %90–110; kaynak hızı/nozül/nem/T/P ile belirlenir. Sabit L/dk atanmaz."
+        },
+        {
+          "label": "Toplam çekiş hacmi",
+          "value": "Hedef tayin sınırı, koşullar ve metot planıyla belirlenir."
+        },
+        {
+          "label": "Sıcaklık",
+          "value": "Prob / filtre 120–134 °C; ilgili onaylı istisnalar saklıdır."
+        },
+        {
+          "label": "Ölçüm süresi",
+          "value": "Method 5 bağlantılı eşit nokta süreleri ve ≥2 dk/nokta; ilgili kaynak mevzuatının toplam süre/hacmi ayrıca gerekir. Kurutma/purge süresi örnekleme süresi değildir."
+        }
+      ],
+      "phases": [
+        {
+          "title": "Hazırlık",
+          "items": [
+            "Doymuş gazda §6.1.4 siklon gerektirir; doymamış ama damlacıklı gazda da filtreyi korumak için önerilir. Siklon zorunluluğu, filtre sonrasındaki isteğe bağlı 50 mL asitli kondensat impingerini zorunlu yapmaz.",
+            "İsteğe bağlı ilk kondensat şişesi kısaltılmış giriş boruludur; asit şişeleri standart, alkali ve silika şişeleri modifiye Greenburg–Smith tipindedir.",
+            "Prob/filtre bölümünü 120–134 °C aralığında tut; uygun alt mevzuat veya onaylı istisnayı ayrıca kontrol et.",
+            "Nozül/prob numuneye temasında cam/kuvars kullan; metal iç prob kullanma. Baca >210 °C ise tek parça cam nozül/iç prob düzeni gerekir (§6.1.1).",
+            "Cam/kuvars nozül ve metal olmayan iç prob kullanılır. Baca >210 °C ise tek parça cam nozül/iç prob gerekir; filtrede kuvars alternatifini §7.1.1 ile değerlendir. Yeni PTFE’den HF çıkışı hedef florür ölçümünü etkileyebilir.",
+            "Eşzamanlı partikül tayininde alternatif PTFE iç prob/siklon/filtre tutucusu kullanılmaz; PTFE filtre desteği korunur ve iki metodun ısıtma koşulları birlikte karşılanır (§2.1 notu)."
+          ]
+        },
+        {
+          "title": "Kaçak kontrolü",
+          "items": [
+            "Ön kaçak testi önerilir; parça değişiminden hemen önce ve ölçüm sonunda test zorunludur. Sonda/ara testte koşuda görülen en yüksek vakum veya üstü kullanılır.",
+            "Method 5 §8.4: kabul edilen kaçak ≤min(ortalama Q ×0,04; 0,57 L/dk). 380 mmHg yaklaşık 50,66 kPa vakumdur; düşük ön test vakumu ancak ölçüm sırasında aşılmıyorsa kullanılabilir. Aşımda yalnız §12.3 hacim düzeltmesi veya ölçümün reddi uygulanır."
+          ]
+        },
+        {
+          "title": "Örnekleme",
+          "items": [
+            "İzokinetik çekişi koru. Kondensat şişesi dolarsa boşaltılan numuneyi koru; yeniden eklenen 50 mL absorbanı nem hesabında dikkate al.",
+            "Filtrede/siklonda sıvı varsa metottaki ölçüm sonrası nem uzaklaştırma koşulunu değerlendir.",
+            "§8.1.6: siklon kullanılmışsa veya filtrede sıvı görülüyorsa prob girişinden koşullandırılmış hava geçir; filtre 120–134 °C. Önce 30 dk, hâlâ sıvı varsa 15 dk aralıklarla kuruluğu kontrol et. Bu süre numune gazı çekiş süresi değildir."
+          ]
+        },
+        {
+          "title": "Geri kazanım",
+          "items": [
+            "Kondensat + asit şişelerini hidrojen halojenür fraksiyonu olarak; alkali şişeleri halojen fraksiyonu olarak ayrı geri kazan. Asit ve alkali fraksiyonları birleştirme.",
+            "Kap 3: kondensat + asit şişeleri ve filtre arkasından asit şişelerine kadar bağlantıların su yıkaması. Kap 4: iki alkali şişe ve kendi bağlantılarının su yıkaması. Nem için dolum öncesi/sonrası hacim veya kütleyi yıkamadan önce belirle.",
+            "§8.2.4 alkali fraksiyonuna sodyum tiyosülfat: 25 mg × beklenen halojen (ppm) × örneklenen kuru standart gaz hacmi (dscm). Beklenen derişim ve kaynak referansındaki gerçek hacim olmadan sabit mg atanmaz.",
+            "Alkali reaktif blankına numuneyle aynı oranda tiyosülfat ekle. Asit, alkali, su ve gerekiyorsa aseton blanklarını ayrı tut; partikül isteniyorsa filtre/ön yıkama ayrı kaplardır.",
+            "§8.1.6 başlığı “Optional” olsa da işlem koşulu açıktır: siklon kullanılmışsa veya filtreden görünür sıvı kalmışsa şartlandırılmış ortam havasıyla kurutma uygulanır. 120–134 °C’de düşük debi; ilk 30 dk sonunda kontrol, sıvı varsa 15’er dk tekrar. Siklon tamamen kuruyana kadar sürdür. Bu süre baca örnekleme süresine/hacmine eklenmez.",
+            "Kurutma örneğindeki ΔH=1 inH₂O ≈249 Pa bir orifis basınç farkıdır; 1 L/dk debi değildir. Şartlandırma tüpünde yaklaşık 150 g taze 8–20 mesh NaOH kaplı silika veya eşdeğeri; iki uçta ≥1 cm uygun elyaf tutulur (§6.1.8).",
+            "İsteğe bağlı kondensat impingeri ölçüm sırasında dolarsa çıkarılan sıvıyı sakla; yeniden eklenen 50 mL 0,1 N H₂SO₄’ü nem bilançosunda ayrıca kaydet. Sökmeden önce kaçak kontrolü yap (§8.1.5)."
+          ]
+        },
+        {
+          "title": "Saklama ve taşıma",
+          "items": [
+            "Numune impinger sıvıları PTFE astarlı kapaklı HDPE veya camda; fraksiyon kimliği ve sıvı seviyesi korunur. Kapak çevresi PTFE bantla emniyete alınır; sıvılar dik, filtre tortu yüzü yukarıda taşınır (§6.2.4, §8.2.7).",
+            "§13.2: HCl ve Cl₂ analizi için toplanan Cl⁻ numuneleri en çok 4 hafta saklanabilir. Bu kararlılık süresi HF, HBr veya Br₂ için otomatik atanmaz. Metin burada sayısal saklama sıcaklığı vermez; laboratuvar kabul/koruma planı ayrıca tanımlanır. §7.2.3’teki 1 ay ise stok standardın raf ömrüdür."
+          ]
+        },
+        {
+          "title": "Laboratuvara teslim",
+          "items": [
+            "Tesis, baca/nokta, tarih, başlangıç–bitiş, metot/sürüm, numuneci ve fraksiyon kimliklerini etiketle.",
+            "Numune kabı, kapak, miktar, blank, mühür, taşıma koşulu, teslim saati ve teslim alanı izlenebilir teslim formuna kaydet.",
+            "Asit/alkali fraksiyonları, yıkamalar ve reaktif blanklarını ayrı kimlikle bildir.",
+            "Asit/alkali numune ve bunlara eş koşullarda hazırlanmış blanklar ayrı analiz edilir. Kaynak halojenür blankı ≤1 µg/mL sınırını §12.1’de tanımlar; bu değer gaz ELV’si değildir."
+          ]
+        }
+      ],
+      "gaps": [
+        "Hedef analitler ve olası HBr/Cl₂ girişimi laboratuvarla eşleştirilir. HF/HBr/Br₂ için klorürün dört haftası otomatik atanmaz. Özel kaynak hükmü/onay ve eşzamanlı PM koşulları ayrıca doğrulanır."
+      ],
+      "evidence": [
+        {
+          "field": "Tren / cihaz / süre / ısıtma",
+          "references": [
+            "W11:1-8",
+            "D09:7-10,22-23"
+          ],
+          "clause": "§1–8; Method 5 bağlantısı"
+        },
+        {
+          "field": "Klor numunesi kararlılığı / blank",
+          "references": [
+            "W11:10,12"
+          ],
+          "clause": "§12.1, §13.2"
+        },
+        {
+          "field": "Koşullu kurutma / nem bilançosu",
+          "references": [
+            "W11:4,6-8"
+          ],
+          "clause": "§6.1.8, §8.1.3–6"
+        },
+        {
+          "field": "Siklonun yeri / zorunluluğu / PM",
+          "references": [
+            "W11:1-4,6-7"
+          ],
+          "clause": "§2.1 notu, §6.1.4–8, §8.1.3–6"
+        }
+      ],
+      "sourceDetails": [
+        {
+          "reference": "W11:1-10,12",
+          "title": "US EPA Method 26A — Hydrogen halides / halogens",
+          "edition": "EMC bağlantısındaki 14.01.2019 nüshası; D06 arşiv başlığı 07.10.2020",
+          "url": "https://www.epa.gov/sites/default/files/2019-06/documents/method_26a.pdf"
+        },
+        {
+          "reference": "D09:7-10,22-23",
+          "title": "EPA Method 5.pdf",
+          "edition": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dioxin_en1948_cooled1",
+      "scope": "Emisyon",
+      "parameter": "Dioksin / furan",
+      "method": "EN 1948-1",
+      "sourceVersion": "2006 — DS/EN nüshası",
+      "variant": "Ek B.7 — soğutulmuş prob, etilen glikol ve PU–filtre–PU",
+      "sources": [
+        "D25:16,18-26,50-53"
+      ],
+      "reviewState": "sections_checked",
+      "train": [
+        {
+          "id": "probe",
+          "kind": "probe",
+          "label": "Su soğutmalı nozül / iç prob",
+          "content": "Titanyum/kuvars/borosilikat; çıkış gazı <20 °C",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "condensate",
+          "kind": "trap",
+          "label": "Kondensat kabı",
+          "content": "2 L kapasite; buz banyosu",
+          "amount": "Başlangıçta 200 mL saf su",
+          "optional": false
+        },
+        {
+          "id": "i1",
+          "kind": "impinger",
+          "label": "İmpinger 1",
+          "content": "Etilen glikol — buz banyosunda",
+          "amount": "200 mL",
+          "optional": false
+        },
+        {
+          "id": "pu1",
+          "kind": "adsorber",
+          "label": "PU köpük 1",
+          "content": "Doğrulanmış temiz adsorber",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "filter",
+          "kind": "filter",
+          "label": "Düz cam elyaf filtre",
+          "content": "İki PU köpük arasında; son adsorpsiyondan önce",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "pu2",
+          "kind": "adsorber",
+          "label": "PU köpük 2",
+          "content": "Son tutma kademesi",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "dryer",
+          "kind": "trap",
+          "label": "Kurutma kulesi",
+          "content": "Yenilenmiş silika jel; bu örnekte evrensel gram verilmez",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "meter",
+          "kind": "meter",
+          "label": "Çekiş ve hacim ölçümü",
+          "content": "Pompa, DGM ve debi kontrol grubu; iç bağlantı sırası cihaz şemasına göre",
+          "amount": "",
+          "optional": false
+        }
+      ],
+      "limits": [
+        {
+          "label": "Çekiş debisi",
+          "value": "Ek B.7 doğrulanmış baca gazı aralığı 0,5–2,5 m³/saat =8,33–41,67 L/dk; nozül başında izokinetik."
+        },
+        {
+          "label": "Toplam çekiş hacmi",
+          "value": "§7.2 notunda tayin sınırı için en az 4 m³ baca gazı numunesi önerilir; koşulsuz minimum değildir. LOQᵢ≤0,5 pg/m³ / I-TEFᵢ hedefi, gerçek laboratuvar kapasitesi ve gaz referansı ile planla."
+        },
+        {
+          "label": "Sıcaklık",
+          "value": "Prob sonrası <20 °C, donma yok; kap ve bubbler buzda. Isıtılmış ön filtrenin <125 °C kuralı bu soğutulmuş prob düzeni değildir."
+        },
+        {
+          "label": "Ölçüm süresi",
+          "value": "Mevzuat/ölçüm planı belirler. §7.2 notunda tarihli 2000/76/EC atfı 6–8 saat, standart validasyonu 6 saattir; bu atıf güncel Türkiye mevzuatı yerine geçirilmez."
+        }
+      ],
+      "phases": [
+        {
+          "title": "Hazırlık",
+          "items": [
+            "Ek B.7: 2 L kondensat kabına 200 mL saf su; ayrı bubbler içine 200 mL etilen glikol. Adsorber modülü PU köpük → düz cam elyaf filtre → PU köpüktür. Dietilen glikol/su 1:2 reçetesi bu varyanta ait değildir.",
+            "Numuneye temas eden yüzeyler son adsorpsiyon kademesine kadar cam/kuvars/titanyum; sızdırmazlık elemanları PTFE, bağlantıda gres yok (§6.2, §9.3.3).",
+            "Filtre verimi: en büyük planlı debide >%99,5 @0,3 µm veya %99,9 @0,6 µm. Her tasarım için son tutma kademesini çiftleyerek ayrı validasyon: orijinal trende toplam I-TEQ’nun >%90’ı bulunmalı; kampanyada adsorber sıcaklığı validasyondaki ortalamayı aşmamalı (§7.1).",
+            "§7.2 Tablo 1: 10 m³ kuru baca gazı ve 0,1 ng I-TEQ/m³ hedefi için ¹³C₁₂-PeCDF 400 pg, HxCDF 400 pg, HpCDF 800 pg; örnekleme standart çözeltisi ≥100 µL ve %4 tetradekan keeper. Beklenen kütle çok farklıysa miktar uyarlanır; değiştirilen işaretli parça yeniden işaretlenip toplam ekleme kaydedilir.",
+            "Her örnekleme standardının geri kazanımı ilgili ekstraksiyon standardına göre >%50 olmalı (§7.2(k)). Bu örnekleme standardı şartı, EN 1948-2/3’teki tüm analitik kabul koşullarının yerine geçmez.",
+            "B.7.4 ilk bubbler içeriğine, B.7.5(e) kondensat kabına örnekleme standardı eklenmesini yazar; §7.2(f) kondensat/filtre/adsorban seçeneklerini içerir. Gerçek ekleme yeri ve toplam miktar laboratuvar planında açık olmalı; eklemeler hesapta çift sayılmaz."
+          ]
+        },
+        {
+          "title": "Kaçak kontrolü",
+          "items": [
+            "§7.2(c): her örnekleme öncesi ve sonrası nozül kapalıyken, örnekleme sırasında kullanılan en düşük basınca boşalt; kaçak debisi normal örnekleme debisinin <%5’i olmalıdır. §9.3.4.2 örnekleme hattı/ekseni değişiminde de kaçak testi ister. Vakum, kaçak debisi ve kabulü kaydet.",
+            "Ek B işletim örneklerinin ek test ayrıntıları ana metindeki <%5 koşulunun yerine geçirilmez. Kaçak testi basıncı/debisi ile izokinetik ayar ayrı kontrol edilir.",
+            "B.7.6 nozül kapalıyken saptanabilen akış varsa kaçağın giderilmesini ister; genel <%5 şartı ayrıca korunur."
+          ]
+        },
+        {
+          "title": "Örnekleme",
+          "items": [
+            "İzokinetik ve temsil edici noktalar EN 13284-1 bağlantılıdır. Genel en az 15 dk aralıkla baca hızı/T, çekiş, filtre ve adsorber T; örnekleme boyunca O₂ kaydı. Varyantın daha sık aralığı varsa onu uygula.",
+            "Önce soğutma suyu; nozül akışa tersken yerleştir, doğru noktada akışa çevir ve çekişi izokinetik ayarla. Soğutulmuş prob sonrası gaz <20 °C; donma yok; kondensat ve bubbler buzda. Hız değişimine göre her 5 veya 10 dk baca şartları/debi ayarı (B.7.7–8).",
+            "Kondensat kabı dolarsa yeni kap işaretli standartlı hazırlanır ve eklenen miktar geri kazanım hesabına dahil edilir."
+          ]
+        },
+        {
+          "title": "Geri kazanım",
+          "items": [
+            "Seri öncesi saha blankı aynı yerde kurulur; prob bacaya sokulmaz, gaz çekilmez, kaçak testi ve söküm yapılır. Blank aynı numune gaz hacmine göre ≤%10 ELV; sonuçtan çıkarılmaz, ölçülen sonuç blanktan küçükse ≤blank raporlanır (§7.3).",
+            "Sahada tekrar kullanılan numuneye temas eden yüzeylerin temizlik sonrası son yıkaması saklanır; takip eden numune ELV’yi aşarsa analiz edilir. Aynı proses/aynı prosedürün kampanya koşulları sağlanmadan tek blank bütün farklı işlere genellenmez.",
+            "B.7.9: valfi kapat, pompayı durdur, probu çıkar; prob soğuyana kadar soğutmayı sürdür. Son hacmi ve kaçağı kaydet.",
+            "Prob içinden yaklaşık 400 mL aseton ve ardından yaklaşık 400 mL tolueni kondensat kabına al. İç probu ayırıp uçlarını folyoyla kapat; adsorber modülünü temiz alanda ayırıp folyoyla sar. Kondensat/bubbler cam bağlantılarını aseton sonra toluenle durula; şişeleri tıpala. Bu hacimler diğer dioksin varyantına evrensel atanmaz."
+          ]
+        },
+        {
+          "title": "Saklama ve taşıma",
+          "items": [
+            "§9.3.5.2: karanlıkta, yaklaşık 25 °C oda sıcaklığını aşmadan; bütün numune kapları için teslim zinciri. Bulaşmayı önleyen, alüminyum astarlı vidalı kapak önerilir; cam/folyo ve temiz kutu seçili fraksiyona göre kullanılır.",
+            "İncelenen Part 1 numune saklama maddesi sayısal genel azami analiz/ekstraksiyon süresi vermez. EN 1948-2/3 ve laboratuvarın onaylı kabul planıyla süreyi eşleştir; PAH’ın −7 °C veya 1 haftası dioksine aktarılmaz."
+          ]
+        },
+        {
+          "title": "Laboratuvara teslim",
+          "items": [
+            "Tesis, baca/nokta, tarih, başlangıç–bitiş, metot/sürüm, numuneci ve fraksiyon kimliklerini etiketle.",
+            "Numune kabı, kapak, miktar, blank, mühür, taşıma koşulu, teslim saati ve teslim alanı izlenebilir teslim formuna kaydet.",
+            "İşaretli standart kimliği/miktarı/ekleme yeri, değiştirilen parçalar, tüm fraksiyonlar, blanklar, gaz hacmi bazı ve sıcaklık geçmişini teslim et."
+          ]
+        }
+      ],
+      "gaps": [
+        "EN 13284-1 tarihli atfı, EN 1948-2/3 tam analitik hükümleri ve Türkiye ulusal baskı/mevzuat eşleşmesi henüz kapanmadı. Ek B bir işletim örneğidir; seçili cihazın validasyonu ayrıca gösterilir.",
+        "B.7.4 / B.7.5 işaretli standart ekleme yerleri birlikte yazılı planlanmalıdır."
+      ],
+      "evidence": [
+        {
+          "field": "Tren / başlangıç dolumu / kontrol / geri kazanım",
+          "references": [
+            "D25:50-53"
+          ],
+          "clause": "Ek B.7.1–9; Şekil B.9"
+        },
+        {
+          "field": "Minimum kalite / koruma",
+          "references": [
+            "D25:18-26"
+          ],
+          "clause": "§6–9"
+        }
+      ],
+      "sourceDetails": [
+        {
+          "reference": "D25:16,18-26,50-53",
+          "title": "DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı",
+          "edition": "DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dioxin_en1948_dilution_auto",
+      "scope": "Emisyon",
+      "parameter": "Dioksin / furan",
+      "method": "EN 1948-1",
+      "sourceVersion": "2006 — DS/EN nüshası",
+      "variant": "Ek B.5 — otomatik seyreltme; iki giriş, tek karışım çıkışı",
+      "sources": [
+        "D25:16,18-26,44-49"
+      ],
+      "reviewState": "sections_checked",
+      "train": [],
+      "limits": [
+        {
+          "label": "Çekiş debisi",
+          "value": "Ek B.5/B.6 doğrulanmış BACA GAZI 1,5–4 m³/saat =25–66,67 L/dk. Toplam seyreltilmiş akış bu değer değildir; izokinetik baca payı kontrol edilir."
+        },
+        {
+          "label": "Toplam çekiş hacmi",
+          "value": "§7.2 notunda tayin sınırı için en az 4 m³ baca gazı numunesi önerilir; koşulsuz minimum değildir. LOQᵢ≤0,5 pg/m³ / I-TEFᵢ hedefi, gerçek laboratuvar kapasitesi ve gaz referansı ile planla."
+        },
+        {
+          "label": "Sıcaklık",
+          "value": "Karışım/numune filtresi <40 °C, yoğuşma yok; adsorber sıcaklığı validasyon ortalamasını aşmaz."
+        },
+        {
+          "label": "Ölçüm süresi",
+          "value": "Mevzuat/ölçüm planı belirler. §7.2 notunda tarihli 2000/76/EC atfı 6–8 saat, standart validasyonu 6 saattir; bu atıf güncel Türkiye mevzuatı yerine geçirilmez."
+        }
+      ],
+      "phases": [
+        {
+          "title": "Hazırlık",
+          "items": [
+            "Ek B.5 bilgi amaçlı seyreltme örneği: kuru/filtreli hava ile karışım; numune filtresi → PU köpük. İmpinger dolumu yoktur. Hava girişindeki filtre/PU ve doğrulama PU’su ayrı tutulur; bir VOC tüpü şeması değildir.",
+            "Numuneye temas eden yüzeyler son adsorpsiyon kademesine kadar cam/kuvars/titanyum; sızdırmazlık elemanları PTFE, bağlantıda gres yok (§6.2, §9.3.3).",
+            "Filtre verimi: en büyük planlı debide >%99,5 @0,3 µm veya %99,9 @0,6 µm. Her tasarım için son tutma kademesini çiftleyerek ayrı validasyon: orijinal trende toplam I-TEQ’nun >%90’ı bulunmalı; kampanyada adsorber sıcaklığı validasyondaki ortalamayı aşmamalı (§7.1).",
+            "§7.2 Tablo 1: 10 m³ kuru baca gazı ve 0,1 ng I-TEQ/m³ hedefi için ¹³C₁₂-PeCDF 400 pg, HxCDF 400 pg, HpCDF 800 pg; örnekleme standart çözeltisi ≥100 µL ve %4 tetradekan keeper. Beklenen kütle çok farklıysa miktar uyarlanır; değiştirilen işaretli parça yeniden işaretlenip toplam ekleme kaydedilir.",
+            "Her örnekleme standardının geri kazanımı ilgili ekstraksiyon standardına göre >%50 olmalı (§7.2(k)). Bu örnekleme standardı şartı, EN 1948-2/3’teki tüm analitik kabul koşullarının yerine geçmez.",
+            "Ek B.5.4: filtreye standart çözeltisi 20–30 µL’lik bölümlerle dağıtılır, kullanmadan önce ≥2 saat beklenir. Genel ≥100 µL toplam çözelti şartı bu küçük dağıtım porsiyonlarıyla karıştırılmaz."
+          ]
+        },
+        {
+          "title": "Kaçak kontrolü",
+          "items": [
+            "§7.2(c): her örnekleme öncesi ve sonrası nozül kapalıyken, örnekleme sırasında kullanılan en düşük basınca boşalt; kaçak debisi normal örnekleme debisinin <%5’i olmalıdır. §9.3.4.2 örnekleme hattı/ekseni değişiminde de kaçak testi ister. Vakum, kaçak debisi ve kabulü kaydet.",
+            "Ek B işletim örneklerinin ek test ayrıntıları ana metindeki <%5 koşulunun yerine geçirilmez. Kaçak testi basıncı/debisi ile izokinetik ayar ayrı kontrol edilir.",
+            "Ek B.5.6: nozül kapalı, örnekleme minimum basıncında kaçak <%5 toplam karışım debisi; iki girişin sızdırmazlığını ekipman prosedürüne göre doğrula."
+          ]
+        },
+        {
+          "title": "Örnekleme",
+          "items": [
+            "İzokinetik ve temsil edici noktalar EN 13284-1 bağlantılıdır. Genel en az 15 dk aralıkla baca hızı/T, çekiş, filtre ve adsorber T; örnekleme boyunca O₂ kaydı. Varyantın daha sık aralığı varsa onu uygula.",
+            "§7.5: numune filtresinde yoğuşma önlenir; katı adsorber filtre arkasında. Seyreltme havası doğrulama adsorpsiyon kademesi her ölçümden sonra değiştirilip saklanır; sonuç ELV’yi aşarsa analiz edilir, aksi halde elden çıkarılabilir. Saha blankına bu kademe dahildir.",
+            "Baca gazı debisi ile toplam karışım ve seyreltme havası debileri ayrı büyüklüklerdir. Baca payı, aynı T/P ve nem bazına düzeltilmiş toplamdan hava payı çıkarılarak belirlenir; sayaçların ham sıcaklıkları farklıyken doğrudan çıkarma yapılmaz. Bu düzende tek karışım çıkışı vardır; fazla çıkışlı VOC düzeninin Vout kuralı aktarılmaz.",
+            "Filtre sıcaklığı <40 °C hedeflenir; ek örnekte “40 °C’yi aşmama” yazımı vardır. Ana ilke §5.1.3 <40 °C’dir; daha yüksek T için eşdeğer sonuç gösterilmeden sınır gevşetilmez."
+          ]
+        },
+        {
+          "title": "Geri kazanım",
+          "items": [
+            "Seri öncesi saha blankı aynı yerde kurulur; prob bacaya sokulmaz, gaz çekilmez, kaçak testi ve söküm yapılır. Blank aynı numune gaz hacmine göre ≤%10 ELV; sonuçtan çıkarılmaz, ölçülen sonuç blanktan küçükse ≤blank raporlanır (§7.3).",
+            "Sahada tekrar kullanılan numuneye temas eden yüzeylerin temizlik sonrası son yıkaması saklanır; takip eden numune ELV’yi aşarsa analiz edilir. Aynı proses/aynı prosedürün kampanya koşulları sağlanmadan tek blank bütün farklı işlere genellenmez.",
+            "B.5.9: nozül/prob ve filtre kutularını dikkatle ayır. Numune filtre/PU’su ile seyreltme havası filtre/PU/doğrulama kademesini ayrı temiz kutularda taşı.",
+            "Nozül/prob/filtre kutularını aseton sonra toluenle yıka. Gerekirse asetona batırılmış cam yünü swabı filtreyle birlikte ekstraksiyona ver. Yıkamaları karanlıkta ortam sıcaklığının altında koru. Bu varyantta evrensel 400+400 mL dolum/yıkama atanmaz."
+          ]
+        },
+        {
+          "title": "Saklama ve taşıma",
+          "items": [
+            "§9.3.5.2: karanlıkta, yaklaşık 25 °C oda sıcaklığını aşmadan; bütün numune kapları için teslim zinciri. Bulaşmayı önleyen, alüminyum astarlı vidalı kapak önerilir; cam/folyo ve temiz kutu seçili fraksiyona göre kullanılır.",
+            "İncelenen Part 1 numune saklama maddesi sayısal genel azami analiz/ekstraksiyon süresi vermez. EN 1948-2/3 ve laboratuvarın onaylı kabul planıyla süreyi eşleştir; PAH’ın −7 °C veya 1 haftası dioksine aktarılmaz."
+          ]
+        },
+        {
+          "title": "Laboratuvara teslim",
+          "items": [
+            "Tesis, baca/nokta, tarih, başlangıç–bitiş, metot/sürüm, numuneci ve fraksiyon kimliklerini etiketle.",
+            "Numune kabı, kapak, miktar, blank, mühür, taşıma koşulu, teslim saati ve teslim alanı izlenebilir teslim formuna kaydet.",
+            "İşaretli standart kimliği/miktarı/ekleme yeri, değiştirilen parçalar, tüm fraksiyonlar, blanklar, gaz hacmi bazı ve sıcaklık geçmişini teslim et."
+          ]
+        }
+      ],
+      "gaps": [
+        "EN 13284-1 tarihli atfı, EN 1948-2/3 tam analitik hükümleri ve Türkiye ulusal baskı/mevzuat eşleşmesi henüz kapanmadı. Ek B bir işletim örneğidir; seçili cihazın validasyonu ayrıca gösterilir."
+      ],
+      "evidence": [
+        {
+          "field": "Seyreltme / kontrol kademesi",
+          "references": [
+            "D25:16,20-22"
+          ],
+          "clause": "§5.1.3, §7.1–7.5"
+        },
+        {
+          "field": "Varyant / debi / geri kazanım",
+          "references": [
+            "D25:44-49"
+          ],
+          "clause": "Bilgi amaçlı Ek B.5/B.6; Şekil B.6/B.8"
+        }
+      ],
+      "diagram": {
+        "type": "mixing",
+        "asset": "assets/diagrams/dioxin_en1948_dilution_auto.png",
+        "shared": [
+          {
+            "id": "probe",
+            "kind": "probe",
+            "label": "Baca nozülü / ısıtılmış prob",
+            "content": "İzokinetik baca gazı; prob baca sıcaklığında",
+            "amount": "",
+            "optional": false
+          },
+          {
+            "id": "mixer",
+            "kind": "splitter",
+            "label": "Karıştırma kanalı",
+            "content": "İki giriş birleşir; karışım <40 °C, yoğuşma yok",
+            "amount": "",
+            "optional": false
+          }
+        ],
+        "dilution": {
+          "label": "Seyreltme havası",
+          "content": "PU ve doğrulama PU’su; hava filtre/adsorban ünitesini her ölçümde değiştir/sakla; §7.5 koşullu analiz",
+          "nodes": [
+            {
+              "id": "air_dryer",
+              "kind": "trap",
+              "label": "Temiz hava hazırlığı",
+              "content": "Kurutma; gerekiyorsa soğutma",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_meter",
+              "kind": "meter",
+              "label": "Seyreltme havası debisi",
+              "content": "Ayrı kalibre ölçüm; T/P bazını kaydet",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_filter",
+              "kind": "filter",
+              "label": "Seyreltme havası filtresi",
+              "content": "Karıştırıcı girişinden önce",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_adsorber",
+              "kind": "adsorber",
+              "label": "Hava adsorbanı / kontrol kademesi",
+              "content": "PU ve doğrulama PU’su; hava filtre/adsorban ünitesini her ölçümde değiştir/sakla; §7.5 koşullu analiz",
+              "amount": "",
+              "optional": false
+            }
+          ]
+        },
+        "branches": [
+          {
+            "id": "sample",
+            "label": "Toplam karışım — tek örnek çıkışı",
+            "nodes": [
+              {
+                "id": "filter",
+                "kind": "filter",
+                "label": "Numune filtresi",
+                "content": "Düz cam elyaf (B.5)",
+                "amount": "",
+                "optional": false
+              },
+              {
+                "id": "adsorber",
+                "kind": "adsorber",
+                "label": "Numune katı adsorbanı",
+                "content": "PU köpük; doğrulanmış yakalama, ışık koruması",
+                "amount": "",
+                "optional": false
+              },
+              {
+                "id": "total_meter",
+                "kind": "meter",
+                "label": "Toplam gaz debisi / çekiş",
+                "content": "Baca + seyreltme havası; T/P bazını kaydet",
+                "amount": "",
+                "optional": false
+              }
+            ]
+          }
+        ]
+      },
+      "sourceDetails": [
+        {
+          "reference": "D25:16,18-26,44-49",
+          "title": "DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı",
+          "edition": "DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dioxin_en1948_dilution_manual",
+      "scope": "Emisyon",
+      "parameter": "Dioksin / furan",
+      "method": "EN 1948-1",
+      "sourceVersion": "2006 — DS/EN nüshası",
+      "variant": "Ek B.6 — manuel seyreltme; iki giriş, tek karışım çıkışı",
+      "sources": [
+        "D25:16,18-26,44-49"
+      ],
+      "reviewState": "sections_checked",
+      "train": [],
+      "limits": [
+        {
+          "label": "Çekiş debisi",
+          "value": "Ek B.5/B.6 doğrulanmış BACA GAZI 1,5–4 m³/saat =25–66,67 L/dk. Toplam seyreltilmiş akış bu değer değildir; izokinetik baca payı kontrol edilir."
+        },
+        {
+          "label": "Toplam çekiş hacmi",
+          "value": "§7.2 notunda tayin sınırı için en az 4 m³ baca gazı numunesi önerilir; koşulsuz minimum değildir. LOQᵢ≤0,5 pg/m³ / I-TEFᵢ hedefi, gerçek laboratuvar kapasitesi ve gaz referansı ile planla."
+        },
+        {
+          "label": "Sıcaklık",
+          "value": "Karışım/numune filtresi <40 °C, yoğuşma yok; adsorber sıcaklığı validasyon ortalamasını aşmaz."
+        },
+        {
+          "label": "Ölçüm süresi",
+          "value": "Mevzuat/ölçüm planı belirler. §7.2 notunda tarihli 2000/76/EC atfı 6–8 saat, standart validasyonu 6 saattir; bu atıf güncel Türkiye mevzuatı yerine geçirilmez."
+        }
+      ],
+      "phases": [
+        {
+          "title": "Hazırlık",
+          "items": [
+            "Ek B.6 bilgi amaçlı seyreltme örneği: kuru/filtreli hava ile karışım; numune filtresi → PU köpük. İmpinger dolumu yoktur. Hava girişindeki filtre/PU ve doğrulama PU’su ayrı tutulur; bir VOC tüpü şeması değildir.",
+            "Numuneye temas eden yüzeyler son adsorpsiyon kademesine kadar cam/kuvars/titanyum; sızdırmazlık elemanları PTFE, bağlantıda gres yok (§6.2, §9.3.3).",
+            "Filtre verimi: en büyük planlı debide >%99,5 @0,3 µm veya %99,9 @0,6 µm. Her tasarım için son tutma kademesini çiftleyerek ayrı validasyon: orijinal trende toplam I-TEQ’nun >%90’ı bulunmalı; kampanyada adsorber sıcaklığı validasyondaki ortalamayı aşmamalı (§7.1).",
+            "§7.2 Tablo 1: 10 m³ kuru baca gazı ve 0,1 ng I-TEQ/m³ hedefi için ¹³C₁₂-PeCDF 400 pg, HxCDF 400 pg, HpCDF 800 pg; örnekleme standart çözeltisi ≥100 µL ve %4 tetradekan keeper. Beklenen kütle çok farklıysa miktar uyarlanır; değiştirilen işaretli parça yeniden işaretlenip toplam ekleme kaydedilir.",
+            "Her örnekleme standardının geri kazanımı ilgili ekstraksiyon standardına göre >%50 olmalı (§7.2(k)). Bu örnekleme standardı şartı, EN 1948-2/3’teki tüm analitik kabul koşullarının yerine geçmez.",
+            "Ek B.5.4: filtreye standart çözeltisi 20–30 µL’lik bölümlerle dağıtılır, kullanmadan önce ≥2 saat beklenir. Genel ≥100 µL toplam çözelti şartı bu küçük dağıtım porsiyonlarıyla karıştırılmaz."
+          ]
+        },
+        {
+          "title": "Kaçak kontrolü",
+          "items": [
+            "§7.2(c): her örnekleme öncesi ve sonrası nozül kapalıyken, örnekleme sırasında kullanılan en düşük basınca boşalt; kaçak debisi normal örnekleme debisinin <%5’i olmalıdır. §9.3.4.2 örnekleme hattı/ekseni değişiminde de kaçak testi ister. Vakum, kaçak debisi ve kabulü kaydet.",
+            "Ek B işletim örneklerinin ek test ayrıntıları ana metindeki <%5 koşulunun yerine geçirilmez. Kaçak testi basıncı/debisi ile izokinetik ayar ayrı kontrol edilir.",
+            "Ek B.6.3: hem prob hem kurutma kulesi girişi kapalı, 75 kPa’ya boşaltılıp pompa valfi kapanır; basınç artışı <0,2 kPa/dk. Bu değer <%5 debi testini kendiliğinden ikame etmez; basınç bazı cihaz/uygulama planında açıklanır."
+          ]
+        },
+        {
+          "title": "Örnekleme",
+          "items": [
+            "İzokinetik ve temsil edici noktalar EN 13284-1 bağlantılıdır. Genel en az 15 dk aralıkla baca hızı/T, çekiş, filtre ve adsorber T; örnekleme boyunca O₂ kaydı. Varyantın daha sık aralığı varsa onu uygula.",
+            "§7.5: numune filtresinde yoğuşma önlenir; katı adsorber filtre arkasında. Seyreltme havası doğrulama adsorpsiyon kademesi her ölçümden sonra değiştirilip saklanır; sonuç ELV’yi aşarsa analiz edilir, aksi halde elden çıkarılabilir. Saha blankına bu kademe dahildir.",
+            "Baca gazı debisi ile toplam karışım ve seyreltme havası debileri ayrı büyüklüklerdir. Baca payı, aynı T/P ve nem bazına düzeltilmiş toplamdan hava payı çıkarılarak belirlenir; sayaçların ham sıcaklıkları farklıyken doğrudan çıkarma yapılmaz. Bu düzende tek karışım çıkışı vardır; fazla çıkışlı VOC düzeninin Vout kuralı aktarılmaz.",
+            "Filtre sıcaklığı <40 °C hedeflenir; ek örnekte “40 °C’yi aşmama” yazımı vardır. Ana ilke §5.1.3 <40 °C’dir; daha yüksek T için eşdeğer sonuç gösterilmeden sınır gevşetilmez."
+          ]
+        },
+        {
+          "title": "Geri kazanım",
+          "items": [
+            "Seri öncesi saha blankı aynı yerde kurulur; prob bacaya sokulmaz, gaz çekilmez, kaçak testi ve söküm yapılır. Blank aynı numune gaz hacmine göre ≤%10 ELV; sonuçtan çıkarılmaz, ölçülen sonuç blanktan küçükse ≤blank raporlanır (§7.3).",
+            "Sahada tekrar kullanılan numuneye temas eden yüzeylerin temizlik sonrası son yıkaması saklanır; takip eden numune ELV’yi aşarsa analiz edilir. Aynı proses/aynı prosedürün kampanya koşulları sağlanmadan tek blank bütün farklı işlere genellenmez.",
+            "B.5.9: nozül/prob ve filtre kutularını dikkatle ayır. Numune filtre/PU’su ile seyreltme havası filtre/PU/doğrulama kademesini ayrı temiz kutularda taşı.",
+            "Nozül/prob/filtre kutularını aseton sonra toluenle yıka. Gerekirse asetona batırılmış cam yünü swabı filtreyle birlikte ekstraksiyona ver. Yıkamaları karanlıkta ortam sıcaklığının altında koru. Bu varyantta evrensel 400+400 mL dolum/yıkama atanmaz."
+          ]
+        },
+        {
+          "title": "Saklama ve taşıma",
+          "items": [
+            "§9.3.5.2: karanlıkta, yaklaşık 25 °C oda sıcaklığını aşmadan; bütün numune kapları için teslim zinciri. Bulaşmayı önleyen, alüminyum astarlı vidalı kapak önerilir; cam/folyo ve temiz kutu seçili fraksiyona göre kullanılır.",
+            "İncelenen Part 1 numune saklama maddesi sayısal genel azami analiz/ekstraksiyon süresi vermez. EN 1948-2/3 ve laboratuvarın onaylı kabul planıyla süreyi eşleştir; PAH’ın −7 °C veya 1 haftası dioksine aktarılmaz."
+          ]
+        },
+        {
+          "title": "Laboratuvara teslim",
+          "items": [
+            "Tesis, baca/nokta, tarih, başlangıç–bitiş, metot/sürüm, numuneci ve fraksiyon kimliklerini etiketle.",
+            "Numune kabı, kapak, miktar, blank, mühür, taşıma koşulu, teslim saati ve teslim alanı izlenebilir teslim formuna kaydet.",
+            "İşaretli standart kimliği/miktarı/ekleme yeri, değiştirilen parçalar, tüm fraksiyonlar, blanklar, gaz hacmi bazı ve sıcaklık geçmişini teslim et."
+          ]
+        }
+      ],
+      "gaps": [
+        "EN 13284-1 tarihli atfı, EN 1948-2/3 tam analitik hükümleri ve Türkiye ulusal baskı/mevzuat eşleşmesi henüz kapanmadı. Ek B bir işletim örneğidir; seçili cihazın validasyonu ayrıca gösterilir."
+      ],
+      "evidence": [
+        {
+          "field": "Seyreltme / kontrol kademesi",
+          "references": [
+            "D25:16,20-22"
+          ],
+          "clause": "§5.1.3, §7.1–7.5"
+        },
+        {
+          "field": "Varyant / debi / geri kazanım",
+          "references": [
+            "D25:44-49"
+          ],
+          "clause": "Bilgi amaçlı Ek B.5/B.6; Şekil B.6/B.8"
+        }
+      ],
+      "diagram": {
+        "type": "mixing",
+        "asset": "assets/diagrams/dioxin_en1948_dilution_manual.png",
+        "shared": [
+          {
+            "id": "probe",
+            "kind": "probe",
+            "label": "Baca nozülü / ısıtılmış prob",
+            "content": "İzokinetik baca gazı; prob baca sıcaklığında",
+            "amount": "",
+            "optional": false
+          },
+          {
+            "id": "mixer",
+            "kind": "splitter",
+            "label": "Karıştırma kanalı",
+            "content": "İki giriş birleşir; karışım <40 °C, yoğuşma yok",
+            "amount": "",
+            "optional": false
+          }
+        ],
+        "dilution": {
+          "label": "Seyreltme havası",
+          "content": "PU ve doğrulama PU’su; hava filtre/adsorban ünitesini her ölçümde değiştir/sakla; §7.5 koşullu analiz",
+          "nodes": [
+            {
+              "id": "air_dryer",
+              "kind": "trap",
+              "label": "Temiz hava hazırlığı",
+              "content": "Kurutma; gerekiyorsa soğutma",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_meter",
+              "kind": "meter",
+              "label": "Seyreltme havası debisi",
+              "content": "Ayrı kalibre ölçüm; T/P bazını kaydet",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_filter",
+              "kind": "filter",
+              "label": "Seyreltme havası filtresi",
+              "content": "Karıştırıcı girişinden önce",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_adsorber",
+              "kind": "adsorber",
+              "label": "Hava adsorbanı / kontrol kademesi",
+              "content": "PU ve doğrulama PU’su; hava filtre/adsorban ünitesini her ölçümde değiştir/sakla; §7.5 koşullu analiz",
+              "amount": "",
+              "optional": false
+            }
+          ]
+        },
+        "branches": [
+          {
+            "id": "sample",
+            "label": "Toplam karışım — tek örnek çıkışı",
+            "nodes": [
+              {
+                "id": "filter",
+                "kind": "filter",
+                "label": "Numune filtresi",
+                "content": "Katlanmış cam elyaf (B.6)",
+                "amount": "",
+                "optional": false
+              },
+              {
+                "id": "adsorber",
+                "kind": "adsorber",
+                "label": "Numune katı adsorbanı",
+                "content": "PU köpük; doğrulanmış yakalama, ışık koruması",
+                "amount": "",
+                "optional": false
+              },
+              {
+                "id": "total_meter",
+                "kind": "meter",
+                "label": "Toplam gaz debisi / çekiş",
+                "content": "Baca + seyreltme havası; T/P bazını kaydet",
+                "amount": "",
+                "optional": false
+              }
+            ]
+          }
+        ]
+      },
+      "sourceDetails": [
+        {
+          "reference": "D25:16,18-26,44-49",
+          "title": "DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı",
+          "edition": "DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pah_iso11338_a",
+      "scope": "Emisyon",
+      "parameter": "PAH",
+      "method": "ISO 11338-1",
+      "sourceVersion": "2003",
+      "variant": "Yöntem A — seyreltme; uçucu PAH için katı adsorbanlı",
+      "sources": [
+        "D27:8-13,20-22",
+        "D28:10,16-17"
+      ],
+      "reviewState": "sections_checked",
+      "train": [],
+      "limits": [
+        {
+          "label": "Çekiş debisi",
+          "value": "Prob içindeki BACA GAZI önerisi 2–8 m³/saat =33,33–133,33 L/dk; toplam karışım/temiz hava akışı değildir. İzokinetik ve cihaz doğrulaması gerekir."
+        },
+        {
+          "label": "Toplam çekiş hacmi",
+          "value": "§5.1 tipik yeterli toplama 8–10 m³; her hedef için zorunlu evrensel hacim değildir. Tayin sınırına göre baca payı/standart hacim planlanır."
+        },
+        {
+          "label": "Sıcaklık",
+          "value": "Prob baca sıcaklığında; seyreltilmiş gaz/filtre <40 °C, yoğuşma yok. Koruma/ekstraksiyon sıcaklığı ayrı izlenir."
+        },
+        {
+          "label": "Ölçüm süresi",
+          "value": "§5.1 tipik yaklaşık 1,5 saat yeterli toplama örneğidir; zorunlu sabit süre değildir. Hedef hacim ve analitik yeterlilikle planla."
+        }
+      ],
+      "phases": [
+        {
+          "title": "Hazırlık",
+          "items": [
+            "Hedef PAH bileşikleri, gaz/partikül fazı, adsorban verimi, tayin sınırı ve ISO 11338-2 laboratuvar yöntemi planlanır. Farklı A/B/C düzenleri için kaynak eşdeğerliği kanıtlanmış genel sonuç iddiasında bulunma.",
+            "Ön etüt: gerçek kesit, hız/T profili, gaz bileşimi/nem, basınç, izokinetik nozül ve kalibrasyon. Her filtre/çözücü/reaktif partisinin PAH arka planını denetle; temas eden camlar ışık korumalı, temiz, mühürlü taşınır.",
+            "Yöntem A: parafin yağı emdirilmiş cam elyaf filtre esasen 4–7 halkalı PAH’ı toplar. 2–3 halkalı daha uçucu PAH raporlanacaksa filtre sonrası katı adsorban ve seyreltme havası kontrolü gerekir. Bu çizim adsorbanlı seçenektir.",
+            "İç standart uygulanmış filtre için ≥2 saat bekle. Saflaştırılmış seyreltme havasının filtre/adsorban ünitesini üzerinden 100 m³ hava geçince değiştir; bu, EN 1948’in her ölçümde değişen doğrulama kademesiyle aynı sıklık değildir."
+          ]
+        },
+        {
+          "title": "Kaçak kontrolü",
+          "items": [
+            "ISO 11338-1 §4.2(c) her örnekleme öncesi kaçak testi ister; bağlantıda gres yok. Son/ara kontroller seçili düzen ve onaylı planla kaydedilir.",
+            "§5.3.2: hem prob nozülü hem hava kurutma kulesi girişi kapalı; kullanılan en düşük mutlak basınca boşaltıp kesme valfini kapat. Kaçak hacim/debisi örnekleme akışının <%5’i; büyükse bulup gider."
+          ]
+        },
+        {
+          "title": "Örnekleme",
+          "items": [
+            "Temsil edici kesit noktalarında ISO 9096 bağlantılı izokinetik çekiş. Filtre/adsorban temas hızı ve kapasitesi hedef bileşikler için doğrulanır; tek sabit debi bütün cihazlara atanmaz. Gaz hacmi, T/P, nem, O₂, süre ve süreç değişimlerini kaydet.",
+            "§5.3.1 manuel ayar en az her 10 dk; otomatik değerlendirme 1 s aralıklarla akış/şart kontrolü. Filtre <40 °C, yoğuşma yok. Gövdedeki 40 °C ayar örneği, minimum şarttaki <40 °C sınırını ortadan kaldırmaz.",
+            "Seyreltme havası ve toplam karışım ayrı ölçülür; aynı T/P/nem bazında fark baca gazı payını verir. Toplam seyreltilmiş karışımı doğrudan baca örnek hacmi diye kullanma."
+          ]
+        },
+        {
+          "title": "Geri kazanım",
+          "items": [
+            "Probun her örnek sonrası nicel geri kazanımı gerekir; kalıcı partikülde asetona batırılmış kuvars yünü swabı filtreyle ekstrakte et. Sahada yeniden kullanılan parçaların temizlik sonrası son yıkamasını sakla; bulaşma şüphesinde analiz et. Blank sonucu numuneden otomatik çıkarılmaz (§4.2–4.3).",
+            "§5.3.3: filtre UV’den korunmuş, hava sızdırmaz muhafazada; adsorban kartuşta cam tıkaçlı ve karanlıkta. Filtre, adsorban ve numuneye ait yıkamalar analize dahildir; hava girişindeki filtre/adsorban bulaşma blankı için ayrıca incelenebilir."
+          ]
+        },
+        {
+          "title": "Saklama ve taşıma",
+          "items": [
+            "ISO 11338-1 §4.2(j): numune karanlıkta −7 °C; ekstraksiyon 1 hafta içinde, tercihen 24 saat içinde. Part 2’nin 0–4 °C / 1 hafta ve ≤−15 °C / 1 ay seçenekleri farklı metinlerdir; uzun seçeneği otomatik süre uzatma sayma, iki bölümün birlikte karşılandığı yazılı planı kullan.",
+            "Part1 §6.3.3 B saha geri kazanımında filtre, adsorban ve ilgili fraksiyonlar için karanlıkta −7 °C belirtir; bu değer kaynak görüntüsünden kontrol edildi.",
+            "Part2 §6.1.4.1 (HPLC) ve §6.2.4.1 (GC-MS): kapalı/ışıktan korunmuş ham numune 0–4 °C’deyse alım bitiminden itibaren 1 hafta içinde EKSTRAKSİYON; −15 °C veya altındaysa 1 ay içinde ekstraksiyon. Bu süreler doğrudan analiz son tarihi değildir.",
+            "Part2 kondensatın HCl ile yaklaşık pH2’ye asitlenmesini ve bu durumda en çok 14 gün saklamayı tarif eder. Bu koruma PAH kondensatı içindir; başka parametrelerin koruma işlemi diye genellenmez.",
+            "Yoğunlaştırılmış ekstrakt ayrı aşamadır: kapalı kahverengi vial, ışıktan koruma ve <4 °C; 30 gün içinde analiz. Bu 30 gün ham filtre/kartuşa bekletme izni vermez.",
+            "Part1’in −7 °C saha ifadesi ile Part2’nin analize hazırlık seçenekleri birbirinin yerine sessizce geçirilmez. Sahadan laboratuvara aşamalar, sıcaklık ve bütün süre başlangıçları numune planında birlikte belirlenir."
+          ]
+        },
+        {
+          "title": "Laboratuvara teslim",
+          "items": [
+            "Tesis, baca/nokta, tarih, başlangıç–bitiş, metot/sürüm, numuneci ve fraksiyon kimliklerini etiketle.",
+            "Numune kabı, kapak, miktar, blank, mühür, taşıma koşulu, teslim saati ve teslim alanı izlenebilir teslim formuna kaydet.",
+            "Filtre, adsorban, kondensat/yıkama ve varsa iç prob/backup fraksiyonları; işaretli standart, gaz payı ve referans koşulları, ham ve düzeltilmiş hacimler ve süre geçmişi ayrı teslim edilir."
+          ]
+        }
+      ],
+      "gaps": [
+        "Part 1 ve Part 2 koruma/ekstraksiyon hükümleri birlikte yazılı planlanmalıdır. ISO 9096 tarihli atfı ve tüm analitik yeterlilik değerlendirmesi tamamlanmadı; kaynak aralıkları cihaz bağımsız sabit ayar değildir."
+      ],
+      "evidence": [
+        {
+          "field": "Yöntem A / debiler / kaçak / örnekleme",
+          "references": [
+            "D27:10-13,20-22"
+          ],
+          "clause": "§5.1–5.3; Ek B.1.2"
+        },
+        {
+          "field": "Koruma ve genel ekstraksiyon",
+          "references": [
+            "D27:9,12",
+            "D28:10,16-17"
+          ],
+          "clause": "§4.2(j), §5.3.3; Part 2 HPLC/GC-MS"
+        }
+      ],
+      "diagram": {
+        "type": "mixing",
+        "asset": "assets/diagrams/pah_iso11338_a.png",
+        "shared": [
+          {
+            "id": "probe",
+            "kind": "probe",
+            "label": "Baca nozülü / ısıtılmış prob",
+            "content": "İzokinetik baca gazı; prob baca sıcaklığında",
+            "amount": "",
+            "optional": false
+          },
+          {
+            "id": "mixer",
+            "kind": "splitter",
+            "label": "Karıştırma kanalı",
+            "content": "İki giriş birleşir; karışım <40 °C, yoğuşma yok",
+            "amount": "",
+            "optional": false
+          }
+        ],
+        "dilution": {
+          "label": "Seyreltme havası",
+          "content": "Hava temizleme filtresi/adsorbanı: 100 m³ hava geçişinden sonra değişim; hedefe göre blank",
+          "nodes": [
+            {
+              "id": "air_dryer",
+              "kind": "trap",
+              "label": "Temiz hava hazırlığı",
+              "content": "Kurutma; gerekiyorsa soğutma",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_meter",
+              "kind": "meter",
+              "label": "Seyreltme havası debisi",
+              "content": "Ayrı kalibre ölçüm; T/P bazını kaydet",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_filter",
+              "kind": "filter",
+              "label": "Seyreltme havası filtresi",
+              "content": "Karıştırıcı girişinden önce",
+              "amount": "",
+              "optional": false
+            },
+            {
+              "id": "air_adsorber",
+              "kind": "adsorber",
+              "label": "Hava adsorbanı / kontrol kademesi",
+              "content": "Hava temizleme filtresi/adsorbanı: 100 m³ hava geçişinden sonra değişim; hedefe göre blank",
+              "amount": "",
+              "optional": false
+            }
+          ]
+        },
+        "branches": [
+          {
+            "id": "sample",
+            "label": "Toplam karışım — tek örnek çıkışı",
+            "nodes": [
+              {
+                "id": "filter",
+                "kind": "filter",
+                "label": "Numune filtresi",
+                "content": "Parafin yağı emdirilmiş cam elyaf; <40 °C, yoğuşma yok",
+                "amount": "",
+                "optional": false
+              },
+              {
+                "id": "adsorber",
+                "kind": "adsorber",
+                "label": "Numune katı adsorbanı",
+                "content": "2–3 halkalı hedef PAH için gerekli; doğrulanmış sorbent",
+                "amount": "",
+                "optional": false
+              },
+              {
+                "id": "total_meter",
+                "kind": "meter",
+                "label": "Toplam gaz debisi / çekiş",
+                "content": "Baca + seyreltme havası; T/P bazını kaydet",
+                "amount": "",
+                "optional": false
+              }
+            ]
+          }
+        ]
+      },
+      "sourceDetails": [
+        {
+          "reference": "D27:8-13,20-22",
+          "title": "ISO 11338 1.pdf",
+          "edition": "",
+          "url": ""
+        },
+        {
+          "reference": "D28:10,16-17",
+          "title": "ISO 11338 2.pdf",
+          "edition": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pah_iso11338_c",
+      "scope": "Emisyon",
+      "parameter": "PAH",
+      "method": "ISO 11338-1",
+      "sourceVersion": "2003",
+      "variant": "Yöntem C — soğutulmuş prob; iki katı adsorban arasında filtre",
+      "sources": [
+        "D27:8-10,15-17,27-30",
+        "D28:10,16-17"
+      ],
+      "reviewState": "sections_checked",
+      "train": [
+        {
+          "id": "probe",
+          "kind": "probe",
+          "label": "Su soğutmalı prob",
+          "content": "Cam/kuvars/titanyum iç yüzey; çıkış <40 °C",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "condensate",
+          "kind": "trap",
+          "label": "Kondensat kabı",
+          "content": "Kahverengi cam; buz banyosu; yeterli kapasite",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "adsorber1",
+          "kind": "adsorber",
+          "label": "Katı adsorban 1",
+          "content": "Seçili iki kademeli düzen; doğrulanmış miktar/kapasite",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "filter",
+          "kind": "filter",
+          "label": "Partikül filtresi",
+          "content": "İki adsorpsiyon kademesi arasında; §7.1/7.3.1",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "adsorber2",
+          "kind": "adsorber",
+          "label": "Katı adsorban 2",
+          "content": "Son tutma kademesi; hedef bileşiğe uygun",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "dryer",
+          "kind": "trap",
+          "label": "Kurutma kulesi",
+          "content": "Adsorpsiyon sonrasında; gaz hacmi/nem planına uygun",
+          "amount": "",
+          "optional": false
+        },
+        {
+          "id": "meter",
+          "kind": "meter",
+          "label": "Çekiş ve hacim ölçümü",
+          "content": "Pompa, DGM ve debi kontrol grubu; iç bağlantı sırası cihaz şemasına göre",
+          "amount": "",
+          "optional": false
+        }
+      ],
+      "limits": [
+        {
+          "label": "Çekiş debisi",
+          "value": "§7.1 cihaz tasarımına bağlı 0,5–2 m³/saat =8,33–33,33 L/dk; izokinetik ve doğrulanmış adsorban aralığı esas."
+        },
+        {
+          "label": "Toplam çekiş hacmi",
+          "value": "Hedef tayin sınırı, beklenen PAH ve fraksiyon geri kazanımıyla planla; bu bölüm evrensel sabit litre vermez."
+        },
+        {
+          "label": "Sıcaklık",
+          "value": "Soğutulmuş prob sonrasında <40 °C; kondensat/varsa sıvı impinger buzda. Numune koruma T’si ayrı."
+        },
+        {
+          "label": "Ölçüm süresi",
+          "value": "Analitik hedef ve gerekli gaz hacmi/proses temsil süresiyle planla; Yöntem A’nın tipik 1,5 saati C’ye zorunlu atanmaz."
+        }
+      ],
+      "phases": [
+        {
+          "title": "Hazırlık",
+          "items": [
+            "Hedef PAH bileşikleri, gaz/partikül fazı, adsorban verimi, tayin sınırı ve ISO 11338-2 laboratuvar yöntemi planlanır. Farklı A/B/C düzenleri için kaynak eşdeğerliği kanıtlanmış genel sonuç iddiasında bulunma.",
+            "Ön etüt: gerçek kesit, hız/T profili, gaz bileşimi/nem, basınç, izokinetik nozül ve kalibrasyon. Her filtre/çözücü/reaktif partisinin PAH arka planını denetle; temas eden camlar ışık korumalı, temiz, mühürlü taşınır.",
+            "Yöntem C’nin seçili §7.3.1 düzeni: su soğutmalı prob → kondensat → ilk katı adsorban → filtre → son katı adsorban. Kaynak iki kademeli adsorber arasında filtreyi tarif eder; B.7 şeklinin tek modüllü örneğiyle birebir aynı cihaz iddiası yoktur.",
+            "İç prob cam/kuvars/titanyum; uygun PTFE prob yalnız <180 °C koşuluyla değerlendirilir. Prob çıkışından adsorpsiyona cam bağlantı; hortum bağlantı yasaktır. Kesilip laboratuvara verilen iç prob da numune fraksiyonudur."
+          ]
+        },
+        {
+          "title": "Kaçak kontrolü",
+          "items": [
+            "ISO 11338-1 §4.2(c) her örnekleme öncesi kaçak testi ister; bağlantıda gres yok. Son/ara kontroller seçili düzen ve onaylı planla kaydedilir.",
+            "§7.3.2: nozül kapalı, örnekleme minimum vakumunda kaçak <%5 normal akış; alternatif yaklaşık 500 hPa boşaltmada basınç artışı + sistem hacmiyle <%5 kaçak hesabıdır. Basınç kararlılığını debi sanma."
+          ]
+        },
+        {
+          "title": "Örnekleme",
+          "items": [
+            "Temsil edici kesit noktalarında ISO 9096 bağlantılı izokinetik çekiş. Filtre/adsorban temas hızı ve kapasitesi hedef bileşikler için doğrulanır; tek sabit debi bütün cihazlara atanmaz. Gaz hacmi, T/P, nem, O₂, süre ve süreç değişimlerini kaydet.",
+            "Soğutma suyunu önce aç; suyun prob içinde buharlaşmasını önle. Prob sonrası gaz <40 °C; kondensat kabı ve varsa sıvı impinger buzda. EN 1948 soğutulmuş probunun <20 °C şartı farklı metottur.",
+            "İç standart kullanılıyorsa kondensat kabı/yoğuşturucuya uygulanır; dolan kap değiştirilirse yeni kap da işaretlenir ve miktar hesapta kaydedilir. Bu katı adsorbanlı kartta evrensel bir impinger çözeltisi/mL dolumu yoktur."
+          ]
+        },
+        {
+          "title": "Geri kazanım",
+          "items": [
+            "Probun her örnek sonrası nicel geri kazanımı gerekir; kalıcı partikülde asetona batırılmış kuvars yünü swabı filtreyle ekstrakte et. Sahada yeniden kullanılan parçaların temizlik sonrası son yıkamasını sakla; bulaşma şüphesinde analiz et. Blank sonucu numuneden otomatik çıkarılmaz (§4.2–4.3).",
+            "§7.3.3: pompayı durdur, soğutma akışkanını boşalt, düzeneği ayır ve probu birkaç kez nicel yıka. Kondensat + yıkamalar kahverengi camda; filtre, katı adsorban, varsa iç prob ve backup ayrıca ekstraksiyon/analize dahildir. İç prob kesilmişse kapalı cam kapta karanlık/soğuk taşı."
+          ]
+        },
+        {
+          "title": "Saklama ve taşıma",
+          "items": [
+            "ISO 11338-1 §4.2(j): numune karanlıkta −7 °C; ekstraksiyon 1 hafta içinde, tercihen 24 saat içinde. Part 2’nin 0–4 °C / 1 hafta ve ≤−15 °C / 1 ay seçenekleri farklı metinlerdir; uzun seçeneği otomatik süre uzatma sayma, iki bölümün birlikte karşılandığı yazılı planı kullan.",
+            "Part1 §6.3.3 B saha geri kazanımında filtre, adsorban ve ilgili fraksiyonlar için karanlıkta −7 °C belirtir; bu değer kaynak görüntüsünden kontrol edildi.",
+            "Part2 §6.1.4.1 (HPLC) ve §6.2.4.1 (GC-MS): kapalı/ışıktan korunmuş ham numune 0–4 °C’deyse alım bitiminden itibaren 1 hafta içinde EKSTRAKSİYON; −15 °C veya altındaysa 1 ay içinde ekstraksiyon. Bu süreler doğrudan analiz son tarihi değildir.",
+            "Part2 kondensatın HCl ile yaklaşık pH2’ye asitlenmesini ve bu durumda en çok 14 gün saklamayı tarif eder. Bu koruma PAH kondensatı içindir; başka parametrelerin koruma işlemi diye genellenmez.",
+            "Yoğunlaştırılmış ekstrakt ayrı aşamadır: kapalı kahverengi vial, ışıktan koruma ve <4 °C; 30 gün içinde analiz. Bu 30 gün ham filtre/kartuşa bekletme izni vermez.",
+            "Part1’in −7 °C saha ifadesi ile Part2’nin analize hazırlık seçenekleri birbirinin yerine sessizce geçirilmez. Sahadan laboratuvara aşamalar, sıcaklık ve bütün süre başlangıçları numune planında birlikte belirlenir."
+          ]
+        },
+        {
+          "title": "Laboratuvara teslim",
+          "items": [
+            "Tesis, baca/nokta, tarih, başlangıç–bitiş, metot/sürüm, numuneci ve fraksiyon kimliklerini etiketle.",
+            "Numune kabı, kapak, miktar, blank, mühür, taşıma koşulu, teslim saati ve teslim alanı izlenebilir teslim formuna kaydet.",
+            "Filtre, adsorban, kondensat/yıkama ve varsa iç prob/backup fraksiyonları; işaretli standart, gaz payı ve referans koşulları, ham ve düzeltilmiş hacimler ve süre geçmişi ayrı teslim edilir."
+          ]
+        }
+      ],
+      "gaps": [
+        "Part 1 ve Part 2 koruma/ekstraksiyon hükümleri birlikte yazılı planlanmalıdır. ISO 9096 tarihli atfı ve tüm analitik yeterlilik değerlendirmesi tamamlanmadı; kaynak aralıkları cihaz bağımsız sabit ayar değildir."
+      ],
+      "evidence": [
+        {
+          "field": "Yöntem C / tren / sınırlar / geri kazanım",
+          "references": [
+            "D27:15-17,27-30"
+          ],
+          "clause": "§7.1–7.3; Ek B.1.4"
+        },
+        {
+          "field": "Genel koruma / analiz planı",
+          "references": [
+            "D27:9",
+            "D28:10,16-17"
+          ],
+          "clause": "§4.2(j); Part 2 HPLC/GC-MS"
+        }
+      ],
+      "sourceDetails": [
+        {
+          "reference": "D27:8-10,15-17,27-30",
+          "title": "ISO 11338 1.pdf",
+          "edition": "",
+          "url": ""
+        },
+        {
+          "reference": "D28:10,16-17",
+          "title": "ISO 11338 2.pdf",
+          "edition": "",
           "url": ""
         }
       ]

@@ -12,9 +12,10 @@ def attach(index,data):
     rules=[('Method 2',['velocity_epa2']),('16911',['velocity_iso16911_pitot']),('Method 5',['dust_epa5']),('Method 17',['dust_epa17']),
         ('10780',['velocity_iso10780']),('9096',['dust_iso9096_out','dust_iso9096_in']),('12039',['gases_iso12039']),
         ('Method 4',['moisture_epa4']),('13284',['dust_en13284_in','dust_en13284_out']),('1911',['hcl_en1911_noniso','hcl_en1911_iso','hcl_en1911_split']),
-        ('26A',['halogen_epa26a']),('Method 29',['metals_epa29_hg','metals_epa29_no_hg']),('14385',['metals_en14385_full','metals_en14385_split']),
+        ('26A',['halogen_epa26a','halogen_epa26a_cyclone']),('Method 29',['metals_epa29_hg','metals_epa29_no_hg']),('14385',['metals_en14385_full','metals_en14385_split']),
         ('12619',['toc_en12619']),('25A',['toc_epa25a']),('13649',['voc_13649_charcoal','voc_13649_td','voc_13649_dynamic']),
-        ('11338',['pah_iso11338_b','pah_iso11338_b_split']),('1948',['dioxin_en1948_filter','dioxin_en1948_liquid','dioxin_en1948_split']),
+        ('11338',['pah_iso11338_a','pah_iso11338_b','pah_iso11338_b_split','pah_iso11338_c']),
+        ('1948',['dioxin_en1948_filter','dioxin_en1948_liquid','dioxin_en1948_split','dioxin_en1948_cooled1','dioxin_en1948_dilution_auto','dioxin_en1948_dilution_manual']),
         ('12341',['ambient_pm10','ambient_pm2_5']),('2341',['dustfall']),('Pasif',['passive']),('426',['cyanide_carb426']),('425',['chromium_carb425']),
         ('CTM 027',['ammonia_ctm027_empty3','ammonia_ctm027_acid3']),('207.1',['ammonia_2071_gs','ammonia_2071_mini']),('13A',['fluoride_epa13a_front','fluoride_epa13a_rear']),
         ('323',['formaldehyde_epa323']),('7935',['so2_iso7935']),('Method 8',['acid_epa8']),('Method 11',['h2s_epa11'])]
@@ -38,9 +39,9 @@ def attach(index,data):
             if state!='source_missing':state='comparison_open'
             reasons+=['ISO 9096:2017 D33 saha/tartım/blank/yıkama bölümleri ve iki filtre varyantı karşılaştırıldı. Ana metin ±%10 iken Tablo 3 −%5/+%15 izokinetik bant veriyor; bu metin içi fark çözülmeden tek otomatik kabul eşiği uygulanmaz.']
         if '11338' in code:
-            state='comparison_open';reasons+=['ISO 11338-1:2003 katalogda 2026’da teyitli. B geri kazanımı, −7 °C saha ifadesi ve Part2 HPLC/GC-MS saklama/ekstraksiyon süreleri karşılaştırıldı. İki bölümün sıcaklık hükümleri birlikte planlanmalı; A/C varyantları ve bütün analitik hükümler henüz kapanmadı.']
+            state='comparison_open';reasons+=['A seyreltme ve C soğutulmuş prob saha bölümleri B varyantlarından ayrı karşılaştırıldı/çizildi. Part1 §4.2(j) −7 °C ve 1 hafta (tercihen 24 saat) ekstraksiyon koşulu eklendi. Part2 koruma seçenekleri otomatik süre uzatımı sayılmaz; iki bölümün birlikte uygulama planı ve tüm analitik yeterlilik henüz kapanmadı.']
         if '1948' in code:
-            state='comparison_open';reasons+=['Filtre/yoğuşturucu düzeninin seçili Ek B örnekleri ayrı çizildi. Seyreltme/soğutulmuş prob alternatiflerinin bütün koşulları ve Parts 2–3 bağlantısı henüz kapanmadı.']
+            state='comparison_open';reasons+=['Ek B.2/B.3/B.4 filtre-yoğuşturucu, B.5/B.6 seyreltme ve B.7 soğutulmuş prob seçili saha bölümleri ayrı karşılaştırıldı/çizildi. Genel §7 kaçak/blank/validasyon/standart geri kazanımı eklendi. B.8 yüksek debili örneğin metoksi/etoksietanol yazımı ve sıra ayrıntıları, EN1948-2/3, tarihli atıf ve ulusal TS eşleşmesi açık. Elde DS/EN kapağı vardır.']
         if '425' in code:
             state='field_sections_checked';reasons+=['CARB425 düzen, pH, blank ve geri kazanım karşılaştırıldı: alımdan geri kazanıma ≤24 saat; geri kazanım sonrası ≤4 °C ve ≤2 hafta. Bu seçili saha karşılaştırması bütün analitik prosedürün nihai onayı değildir.']
         if '426' in code:
@@ -58,14 +59,14 @@ def attach(index,data):
             reasons=['Belirtilen yöntem kartlarının kaynak izli saha bölümleri karşılaştırıldı. Bu durum bütün standardın, tüm analitik işlemlerin veya güncel ulusal uygulamanın nihai onayı değildir.']
         rows.append(dict(code=code,title=item['title'],state=state,profileIds=ids,
             sourceReferences=list(dict.fromkeys(r for pid in ids for r in profiles[pid]['sources'])),remaining=reasons))
-    index['auditMatrix']=dict(asOf='2026-11-27',allStandardsFinallyVerified=False,
+    index['auditMatrix']=dict(asOf='2026-11-30',allStandardsFinallyVerified=False,
         meaning='Saha bölümü karşılaştırması, kaynak erişimi ve nihai teknik onay ayrı durumlardır.',
         labels=dict(field_sections_checked='Seçili saha bölümleri karşılaştırıldı',comparison_open='Teknik karşılaştırma açık',source_missing='Tam birincil kaynak eksik'),rows=rows)
     return rows
 
 def write_report(rows):
     labels={'field_sections_checked':'Saha bölümleri karşılaştırıldı','comparison_open':'Teknik karşılaştırma açık','source_missing':'Birincil kaynak eksik'}
-    lines=['# Teknik doğrulama matrisi — 27 Kasım 2026','',
+    lines=['# Teknik doğrulama matrisi — 30 Kasım 2026','',
         '37 katalog başlığı, 37 ayrı standart veya 37 nihai onay anlamına gelmez. Bazı başlıklarda birden fazla yöntem vardır; aynı yöntem farklı başlıklarda da geçer. **Tüm standartların nihai teknik doğrulaması tamamlanmadı.**','',
         'Aşağıdaki durumlar kaynak erişimini ve uygulamadaki seçili saha bölümlerini gösterir. Laboratuvar yeterliliği, cihaz validasyonu, ilgili mevzuat ve saha özelindeki kabul planı ayrıca gerekir.','',
         '| Katalog başlığı | Durum | Kalan karşılaştırma / kapsam |','|---|---|---|']
@@ -73,6 +74,7 @@ def write_report(rows):
         lines.append('| '+row['code']+' | '+labels[row['state']]+' | '+' '.join(row['remaining']).replace('|','/')+' |')
     lines+=['','## Kaynak ayrımı','',
         'D26 dosyası ISO 16911 standardının tam metni değil, eğitim sunumudur. Tam standart L04; VOC tam metni L05’tir. D31’e eşit yeni 12141 yüklemesi 2024 baskısı değildir. Lisanslı PDF’ler açık uygulama deposuna kopyalanmaz; özgün Türkçe rehber, kaynak izleri ve dosya özetleri tutulur.','',
-        'ISO 16911-1 ikinci baskı 27 Kasım 2026 kontrolünde 60.00 (under publication), planlanan tarih Aralık 2026 durumundadır. 2013 baskısıyla hazırlanmış kart yeni baskıya göre doğrulanmış sayılmaz. ISO ve EN/TS kabul tarihleri ayrı izlenir.','',
+        'D25 dosyasının kapağı DS/EN 1948-1:2006, EN ile IDT’dir; adındaki TS ibaresi Türkiye ulusal baskı kanıtı değildir. EN1948’in seçili örnekleri Türkçe rehberde özgün olarak anlatılır; tam metin yayımlanmaz.','',
+        'ISO 16911-1 ikinci baskı 30 Kasım 2026 kontrolünde 60.00 (under publication), planlanan tarih Aralık 2026 durumundadır. 2013 baskısıyla hazırlanmış kart yeni baskıya göre doğrulanmış sayılmaz. ISO ve EN/TS kabul tarihleri ayrı izlenir.','',
         'Kaynak: https://www.iso.org/standard/85707.html ; https://www.iso.org/standard/57947.html','']
     (ROOT/'docs/TEKNIK_DOGRULAMA_MATRISI.md').write_text('\n'.join(lines),encoding='utf-8')

@@ -7,6 +7,25 @@ import 'package:emisyon_standartlari_cep_rehberi/field_guide.dart';
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
+  testWidgets('Offline Android: single-outlet dilution assets and zoom', (tester) async {
+    final data=await FieldGuideRepository.load();
+    for(final id in ['pah_iso11338_a','dioxin_en1948_dilution_auto','dioxin_en1948_dilution_manual']) {
+      final p=Map<String,dynamic>.from((data['profiles'] as List).firstWhere((p)=>p['id']==id) as Map);
+      await tester.pumpWidget(MaterialApp(key:ValueKey(id),home:MethodGuidePage(profiles:[p])));
+      await tester.pumpAndSettle();
+      await tester.scrollUntilVisible(find.text('Seyreltme ve analiz akışı'),250,scrollable:find.byType(Scrollable).first);
+      expect(find.text('Ana ve yan kol şeması'),findsNothing);
+      await tester.scrollUntilVisible(find.text('Şemayı tam ekran aç'),250,scrollable:find.byType(Scrollable).first);
+      await tester.ensureVisible(find.text('Şemayı tam ekran aç'));
+      await tester.tap(find.text('Şemayı tam ekran aç'));
+      await tester.pumpAndSettle();
+      expect(find.byType(AssetTrainPage),findsOneWidget);
+      expect(find.byType(InteractiveViewer),findsOneWidget);
+      expect(tester.takeException(),isNull,reason:id);
+      await tester.pageBack();await tester.pumpAndSettle();
+    }
+  });
+
   testWidgets('Offline Android: home, parameter, train, zoom and explained quiz', (tester) async {
     app.main();
     await tester.pumpAndSettle();

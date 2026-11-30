@@ -1,6 +1,14 @@
 # Emisyon İmisyon Ölçüm Standartları
 
-## 0.8.2 — kaynak karşılaştırmaları ve yöntem ayrımları
+## 0.9.0 — siklonlu, soğutulmuş prob ve seyreltme varyantları
+
+51 metot/varyant kartı, 43 çizim ve 225 açıklamalı soru (31 imisyon). EPA26A siklonlu doymuş gaz, EN1948 soğutulmuş prob (B.7), otomatik/manuel seyreltme (B.5/B.6), PAH seyreltme A ve soğutulmuş prob C ayrı kartlardır. Tek çıkışlı seyreltme, fazla çıkışlı VOC düzeninden ayrı çizilir; bütün çizimler çevrimdışı yakınlaştırılır.
+
+EN1948 ana metninin <%5 kaçak, blank, validasyon ve işaretli standart geri kazanımı şartları eklendi. PAH Part1’in 1 hafta/tercihen 24 saat ekstraksiyon hükmü tüm PAH kartlarına işlendi; Part2 seçenekleri otomatik süre uzatımı sayılmaz. Kaynak D25’in gerçek kapağı DS/EN olarak düzeltildi. [0.9.0 teknik karşılaştırma kaydı](docs/DOGRULAMA_0_9_0.md).
+
+**Bütün standartların nihai teknik doğrulaması tamamlanmadı.** Açık karşılaştırmalar ve eksik tam metinler [teknik doğrulama matrisinde](docs/TEKNIK_DOGRULAMA_MATRISI.md) ve uygulamanın kaynaklar ekranında görünür. APK, ilgili commit’in derleme ve çevrimdışı Android kabul adımları başarıyla tamamlandıktan sonra Actions Artifacts bölümünden indirilir.
+
+## Önceki 0.8.2 kapsamı
 
 45 metot/varyant kartı, 37 çizim ve 205 açıklamalı soru (31 imisyon). Yeni kartlar: aktif karbon VOC, TD VOC, dinamik seyreltme, EN ISO 16911-1 Pitot, EPA2, EPA5, EPA17, EN12619, EPA25A, ISO9096 iç/dış filtre, ISO10780 ve ISO12039 dışarı çekişli AMS. Dinamik seyreltme çiziminde temiz gaz girişi, baca gazı girişi, analiz kolu ve fazla karışım çıkışı ayrı gösterilir.
 

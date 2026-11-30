@@ -63,6 +63,43 @@ class FieldGuideTests(unittest.TestCase):
         self.assertEqual(optional[0]['amount'],'50 mL')
         self.assertEqual(sum(x['kind']=='impinger' and not x['optional'] for x in train),5)
 
+    def test_saturated_halogen_has_cyclone_independent_of_optional_impinger(self):
+        dry=P['halogen_epa26a']['train']
+        wet=P['halogen_epa26a_cyclone']['train']
+        self.assertNotIn('cyclone',[n['kind'] for n in dry])
+        self.assertEqual([n['kind'] for n in wet][:3],['probe','cyclone','filter'])
+        self.assertFalse(wet[1]['optional'])
+        self.assertEqual([n['id'] for n in wet if not n['optional']][:3],['probe','cyclone','filter'])
+
+    def test_dilution_train_distinguishes_single_outlet_from_voc_excess_output(self):
+        for pid in ('pah_iso11338_a','dioxin_en1948_dilution_auto','dioxin_en1948_dilution_manual'):
+            d=P[pid]['diagram']
+            self.assertEqual(d['type'],'mixing')
+            self.assertEqual(len(d['branches']),1)
+            self.assertEqual([n['kind'] for n in d['dilution']['nodes']],['trap','meter','filter','adsorber'])
+            self.assertEqual(d['branches'][0]['nodes'][-1]['id'],'total_meter')
+            bad=copy.deepcopy(DATA)
+            bp=next(p for p in bad['profiles'] if p['id']==pid)
+            bp['diagram']['branches'].append(copy.deepcopy(bp['diagram']['branches'][0]))
+            with self.assertRaises(AssertionError):validate(bad,SOURCES)
+
+    def test_cooled_dioxin_retains_pu_filter_pu_and_its_own_fills(self):
+        t=P['dioxin_en1948_cooled1']['train']
+        self.assertEqual([n['id'] for n in t][:6],['probe','condensate','i1','pu1','filter','pu2'])
+        self.assertEqual(t[2]['content'],'Etilen glikol — buz banyosunda')
+        self.assertEqual(t[2]['amount'],'200 mL')
+        self.assertEqual(t[1]['amount'],'Başlangıçta 200 mL saf su')
+        self.assertEqual([n['id'] for n in P['pah_iso11338_c']['train']][2:5],['adsorber1','filter','adsorber2'])
+
+    def test_pah_deadline_and_dioxin_general_leak_apply_to_all_variants(self):
+        for p in DATA['profiles']:
+            if 'ISO 11338' in p['method']:
+                storage=next(s['items'] for s in p['phases'] if s['title']=='Saklama ve taşıma')
+                self.assertTrue(any('§4.2(j)' in s and '1 hafta' in s for s in storage),p['id'])
+            if p['method']=='EN 1948-1':
+                leak=next(s['items'] for s in p['phases'] if s['title']=='Kaçak kontrolü')
+                self.assertTrue(any('§7.2(c)' in s and '<%5' in s for s in leak),p['id'])
+
     def test_pah_dioxin_do_not_share_generic_bottle_train(self):
         for pid in ('pah_iso11338_b','dioxin_en1948_filter'):
             kinds = [x['kind'] for x in P[pid]['train']]

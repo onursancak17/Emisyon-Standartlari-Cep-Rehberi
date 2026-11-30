@@ -24,6 +24,8 @@ def lines_for(n,w):
     if n.get('amount'):parts.append((n['amount'],26,True))
     return [(line,size,b) for text,size,b in parts for line in wrap(text,w-40,font(size,b))]
 def render(p):
+    if p['diagram'].get('type')=='mixing':
+        return render_mixing(p)
     if p['diagram'].get('type')=='dilution':
         return render_dilution(p)
     diagram=p['diagram'];bw=340;gap=40;prefix_x=70;branch_x=1370
@@ -61,6 +63,48 @@ def render(p):
     text('Kaynak: '+', '.join(p['sources'])+' · Koşullar ve kaynak maddeleri uygulamadaki yöntem kartındadır.',70,h-90,w-140,26)
     target=ROOT/diagram['asset'];target.parent.mkdir(parents=True,exist_ok=True);im.save(target,optimize=True)
     print(target)
+
+def render_mixing(p):
+    diagram=p['diagram'];bw=420;gap=75;left=70
+    air=diagram['dilution']['nodes']
+    sample=diagram['shared']+diagram['branches'][0]['nodes']
+    w=left+len(sample)*(bw+gap);air_y=270;sample_y=1000
+    air_h=max(300,max(sum(size+12 for _,size,_ in lines_for(n,bw))+40 for n in air))
+    sample_h=max(300,max(sum(size+12 for _,size,_ in lines_for(n,bw))+40 for n in sample))
+    sample_y=max(sample_y,air_y+air_h+260);h=sample_y+sample_h+230
+    im=Image.new('RGB',(w,h),'#f3f7fa');d=ImageDraw.Draw(im)
+    def text(s,x,y,width,size=30,b=False):
+        for line in wrap(s,width,font(size,b)):
+            d.text((x,y),line,font=font(size,b),fill=navy);y+=size+10
+    def box(n,x,y,bh):
+        d.rounded_rectangle((x,y,x+bw,y+bh),22,fill='white',outline=teal,width=3)
+        yy=y+18
+        for line,size,b in lines_for(n,bw):
+            d.text((x+20,yy),line,font=font(size,b),fill=navy);yy+=size+12
+    def arrow(points,down=False):
+        d.line(points,fill=teal,width=7,joint='curve');x,y=points[-1]
+        d.polygon([(x,y),(x-10,y-18),(x+10,y-18)] if down else [(x,y),(x-18,y-10),(x-18,y+10)],fill=teal)
+    text(f'{p["parameter"]} · {p["method"]}',70,35,w-140,52,True)
+    text(p['variant'],70,115,w-140,30)
+    text('SEYRELTME HAVASI GİRİŞİ',left,air_y-65,w-140,32,True)
+    for i,n in enumerate(air):
+        x=left+i*(bw+gap);box(n,x,air_y,air_h)
+        if i<len(air)-1:arrow([(x+bw,air_y+65),(x+bw+gap,air_y+65)])
+    # İkinci gaz girişi karıştırıcıya girer; numune akışından çıkan ikinci kol yoktur.
+    air_end=left+(len(air)-1)*(bw+gap)+bw
+    mixer_x=left+bw+gap
+    elbow_y=air_y+air_h+95
+    arrow([(air_end,air_y+65),(air_end+45,air_y+65),(air_end+45,elbow_y),
+           (mixer_x+bw/2,elbow_y),(mixer_x+bw/2,sample_y)],down=True)
+    text('NUMUNE AKIŞI',left,sample_y-80,bw,31,True)
+    for i,n in enumerate(sample):
+        x=left+i*(bw+gap);box(n,x,sample_y,sample_h)
+        if i<len(sample)-1:arrow([(x+bw,sample_y+65),(x+bw+gap,sample_y+65)])
+    text('Baca payı = toplam karışım − seyreltme havası; önce aynı T/P ve nem bazına getir.',70,h-170,w-140,30,True)
+    text('Fazla karışım çıkışı çizilmez. Özgün ilke şeması; ekipman imalat çizimi değildir. Kaynak: '+', '.join(p['sources']),70,h-95,w-140,25)
+    target=ROOT/diagram['asset'];target.parent.mkdir(parents=True,exist_ok=True);im.save(target,optimize=True)
+    print(target)
+
 
 def render_dilution(p):
     diagram=p['diagram'];w=2460;h=1530;bw=370

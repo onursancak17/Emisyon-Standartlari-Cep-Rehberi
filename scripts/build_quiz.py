@@ -6,6 +6,7 @@ from quiz_primary import extend
 from quiz_en import extend as extend_en
 from quiz_advanced import extend as extend_advanced
 from quiz_review import extend as extend_review
+from quiz_variants import extend as extend_variants
 
 ROOT=Path(__file__).resolve().parents[1]
 catalog={}
@@ -164,6 +165,7 @@ extend(add)
 extend_en(add)
 extend_advanced(add)
 extend_review(add)
+extend_variants(add)
 
 payload=dict(schemaVersion=1,title='Emisyon / İmisyon Açıklamalı Testler',
  notice='Eğitim ve öz değerlendirme içindir; mesleki yetki veya standart uygunluk belgesi değildir. Sorular belirtilen kaynak sürümü / kapsamıyla değerlendirilir.',

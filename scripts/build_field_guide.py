@@ -11,6 +11,7 @@ from epa_field_review import extend as extend_epa_review, SOURCES as EPA_REVIEW_
 from voc_velocity_review import extend as extend_voc_velocity, SOURCES as NEW_LOCAL_SOURCES
 from instrument_review import extend as extend_instruments
 from iso_field_review import extend as extend_iso_review
+from variant_review import extend as extend_variants
 from audit_matrix import attach as attach_audit, write_report as write_audit_report
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -235,9 +236,10 @@ extend_epa_review(data,profile,node,imp,meter,common_delivery)
 extend_voc_velocity(data,profile,node,imp,meter,common_delivery)
 extend_instruments(data,profile,node,imp,meter,common_delivery)
 extend_iso_review(data,profile,node,imp,meter,common_delivery)
+extend_variants(data,profile,node,imp,meter,common_delivery)
 
 source_index = json.loads((ROOT/'docs/SOURCE_INDEX.json').read_text(encoding='utf-8'))
-source_index['reviewedAt']='2026-11-27'
+source_index['reviewedAt']='2026-11-30'
 source_index['documents'] = [s for s in source_index['documents'] if s['id'][0] not in 'WL'] + WEB_SOURCES + LOCAL_SOURCES + EXTRA_SOURCES + EPA_REVIEW_SOURCES + NEW_LOCAL_SOURCES
 source_index['catalogChecks'] = [
     dict(method='ISO 16911-1',archiveEdition='2013',currentEdition='2013; ikinci baskı yayım aşamasında',
@@ -269,6 +271,7 @@ for s in source_index['documents']:
         'Kurum içi ölçüm talimatı' if s['id'][0]=='D' and n>=34 else 'Birincil standart / yöntem metni')
     if s['id']=='D26':
         s['title']='EN ISO 16911 hakkında eğitim sunumu — standart tam metni değildir'
+    if s['id']=='D25':s.update(title='DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı',edition='DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.',sha256='7ae8f5faad89bb66b9514da3a3a8a48e7f62fdaa4adaa6d67176c90ccac1fa0f')
     if s['id']=='D23':s.update(title='BS EN 12341:2023 — ortam PM10 / PM2,5',edition='EN 12341:2023; arşiv dosya adında TS yazmasına rağmen BS baskısı')
     if s['id']=='D31':s.update(edition='TS ISO 12141:2004, esas ISO 12141:2002; ISO 2024 sürümü değildir')
     if s['id']=='D29':s.update(edition='ISO 10780:1994 / TS Nisan 1999')
@@ -309,7 +312,7 @@ topics = [
  ('Rapor ve teslim zinciri', ['Metot/sürüm, saha koşulları, gerçek okumalar, düzeltmeler, sapmalar, blanklar ve numune kimlikleri sonuçla izlenebilir olmalı.', 'Konsantrasyon ve kütlesel debiyi doğru kuru/yaş baz ve referans koşullarıyla birlikte raporla.']),
 ]
 
-payload = dict(schemaVersion=1, reviewedAt='2026-11-27',
+payload = dict(schemaVersion=1, reviewedAt='2026-11-30',
  notice='Geliştirme sürümü: şema kontrolü, tam yöntem onayı ve güncel yürürlük kontrolü aynı şey değildir. Arşiv kaynaklı bilgi güncel metotla eşleştirilmeden sahada tek başına talimat sayılmaz.',
  profiles=data, fundamentals=[dict(title=t, items=items) for t, items in topics])
 (ROOT/'assets/field_guide.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

@@ -1,7 +1,7 @@
 {
   "repository": "onursancak17/EuroMetrics-Rapor",
   "commit": "2620adb1dca2938a2198fd9bf1d264426fd89bca",
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-30",
   "notice": "Kaynak kimlik/sayfa dizini; tam PDF metni yayımlanmaz. Arşiv sürümü güncel yürürlük iddiası değildir.",
   "documents": [
     {
@@ -202,8 +202,10 @@
       "sha": "9dc62a3d682002728198ee53287897d083f4320b",
       "id": "D25",
       "pages": 66,
-      "title": "TS EN 1948 1.pdf",
-      "sourceKind": "Birincil standart / yöntem metni"
+      "title": "DS/EN 1948-1:2006 — İngilizce EN metni, Danimarka ulusal kapağı",
+      "sourceKind": "Birincil standart / yöntem metni",
+      "edition": "DS/EN 1948-1:2006, 24.07.2006; EN ile IDT. Dosya adındaki TS ibaresi ulusal baskı kanıtı değildir.",
+      "sha256": "7ae8f5faad89bb66b9514da3a3a8a48e7f62fdaa4adaa6d67176c90ccac1fa0f"
     },
     {
       "path": "standards_sources/TS_EN/TS_EN_ISO_16911.pdf",
@@ -632,7 +634,7 @@
     }
   ],
   "auditMatrix": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "allStandardsFinallyVerified": false,
     "meaning": "Saha bölümü karşılaştırması, kaynak erişimi ve nihai teknik onay ayrı durumlardır.",
     "labels": {
@@ -778,7 +780,8 @@
         "title": "EPA Method 26A Hidrojen Halidler ve Halojenler",
         "state": "field_sections_checked",
         "profileIds": [
-          "halogen_epa26a"
+          "halogen_epa26a",
+          "halogen_epa26a_cyclone"
         ],
         "sourceReferences": [
           "W11:1-10,12",
@@ -844,16 +847,21 @@
         "title": "TS ISO 11338 PAH Örneklemesi",
         "state": "comparison_open",
         "profileIds": [
+          "pah_iso11338_a",
           "pah_iso11338_b",
-          "pah_iso11338_b_split"
+          "pah_iso11338_b_split",
+          "pah_iso11338_c"
         ],
         "sourceReferences": [
+          "D27:8-13,20-22",
+          "D28:10,16-17",
           "D27:13-15",
           "D28:8-11,14-18",
-          "D27:13-15,25"
+          "D27:13-15,25",
+          "D27:8-10,15-17,27-30"
         ],
         "remaining": [
-          "ISO 11338-1:2003 katalogda 2026’da teyitli. B geri kazanımı, −7 °C saha ifadesi ve Part2 HPLC/GC-MS saklama/ekstraksiyon süreleri karşılaştırıldı. İki bölümün sıcaklık hükümleri birlikte planlanmalı; A/C varyantları ve bütün analitik hükümler henüz kapanmadı."
+          "A seyreltme ve C soğutulmuş prob saha bölümleri B varyantlarından ayrı karşılaştırıldı/çizildi. Part1 §4.2(j) −7 °C ve 1 hafta (tercihen 24 saat) ekstraksiyon koşulu eklendi. Part2 koruma seçenekleri otomatik süre uzatımı sayılmaz; iki bölümün birlikte uygulama planı ve tüm analitik yeterlilik henüz kapanmadı."
         ]
       },
       {
@@ -863,14 +871,19 @@
         "profileIds": [
           "dioxin_en1948_filter",
           "dioxin_en1948_liquid",
-          "dioxin_en1948_split"
+          "dioxin_en1948_split",
+          "dioxin_en1948_cooled1",
+          "dioxin_en1948_dilution_auto",
+          "dioxin_en1948_dilution_manual"
         ],
         "sourceReferences": [
           "D25:15,20-26,41-43",
-          "D25:15-26,32-38"
+          "D25:15-26,32-38",
+          "D25:16,18-26,50-53",
+          "D25:16,18-26,44-49"
         ],
         "remaining": [
-          "Filtre/yoğuşturucu düzeninin seçili Ek B örnekleri ayrı çizildi. Seyreltme/soğutulmuş prob alternatiflerinin bütün koşulları ve Parts 2–3 bağlantısı henüz kapanmadı."
+          "Ek B.2/B.3/B.4 filtre-yoğuşturucu, B.5/B.6 seyreltme ve B.7 soğutulmuş prob seçili saha bölümleri ayrı karşılaştırıldı/çizildi. Genel §7 kaçak/blank/validasyon/standart geri kazanımı eklendi. B.8 yüksek debili örneğin metoksi/etoksietanol yazımı ve sıra ayrıntıları, EN1948-2/3, tarihli atıf ve ulusal TS eşleşmesi açık. Elde DS/EN kapağı vardır."
         ]
       },
       {

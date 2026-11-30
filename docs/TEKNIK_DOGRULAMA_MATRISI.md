@@ -1,4 +1,4 @@
-# Teknik doğrulama matrisi — 27 Kasım 2026
+# Teknik doğrulama matrisi — 30 Kasım 2026
 
 37 katalog başlığı, 37 ayrı standart veya 37 nihai onay anlamına gelmez. Bazı başlıklarda birden fazla yöntem vardır; aynı yöntem farklı başlıklarda da geçer. **Tüm standartların nihai teknik doğrulaması tamamlanmadı.**
 
@@ -19,8 +19,8 @@ Aşağıdaki durumlar kaynak erişimini ve uygulamadaki seçili saha bölümleri
 | EPA Method 29 | Saha bölümleri karşılaştırıldı | Belirtilen yöntem kartlarının kaynak izli saha bölümleri karşılaştırıldı. Bu durum bütün standardın, tüm analitik işlemlerin veya güncel ulusal uygulamanın nihai onayı değildir. |
 | TS EN 14385 | Teknik karşılaştırma açık | Çözelti, kap, verim, yıkama ve <25 °C saha / <6 °C laboratuvar / 4 hafta karşılaştırıldı. §8.1’de 180 °C yazımının yüksek baca sıcaklığına uygulanışı ve ulusal TS baskısı eşleşmesi açık. |
 | TS EN 12619 / TSE CEN/TS 13649 | Saha bölümleri karşılaştırıldı | Belirtilen yöntem kartlarının kaynak izli saha bölümleri karşılaştırıldı. Bu durum bütün standardın, tüm analitik işlemlerin veya güncel ulusal uygulamanın nihai onayı değildir. |
-| TS ISO 11338 / ilgili PAH saha uygulamaları | Teknik karşılaştırma açık | ISO 11338-1:2003 katalogda 2026’da teyitli. B geri kazanımı, −7 °C saha ifadesi ve Part2 HPLC/GC-MS saklama/ekstraksiyon süreleri karşılaştırıldı. İki bölümün sıcaklık hükümleri birlikte planlanmalı; A/C varyantları ve bütün analitik hükümler henüz kapanmadı. |
-| TS EN 1948-1 | Teknik karşılaştırma açık | Filtre/yoğuşturucu düzeninin seçili Ek B örnekleri ayrı çizildi. Seyreltme/soğutulmuş prob alternatiflerinin bütün koşulları ve Parts 2–3 bağlantısı henüz kapanmadı. |
+| TS ISO 11338 / ilgili PAH saha uygulamaları | Teknik karşılaştırma açık | A seyreltme ve C soğutulmuş prob saha bölümleri B varyantlarından ayrı karşılaştırıldı/çizildi. Part1 §4.2(j) −7 °C ve 1 hafta (tercihen 24 saat) ekstraksiyon koşulu eklendi. Part2 koruma seçenekleri otomatik süre uzatımı sayılmaz; iki bölümün birlikte uygulama planı ve tüm analitik yeterlilik henüz kapanmadı. |
+| TS EN 1948-1 | Teknik karşılaştırma açık | Ek B.2/B.3/B.4 filtre-yoğuşturucu, B.5/B.6 seyreltme ve B.7 soğutulmuş prob seçili saha bölümleri ayrı karşılaştırıldı/çizildi. Genel §7 kaçak/blank/validasyon/standart geri kazanımı eklendi. B.8 yüksek debili örneğin metoksi/etoksietanol yazımı ve sıra ayrıntıları, EN1948-2/3, tarihli atıf ve ulusal TS eşleşmesi açık. Elde DS/EN kapağı vardır. |
 | TS EN 12341 / EPA 40 CFR 50-53 | Teknik karşılaştırma açık | İlgili tam birincil yöntem/mevzuat nüshası yeterli değil. Eğitim notu, kurum içi talimat ve yaklaşım özeti birincil standart yerine geçmez. EN12341:2023 saha/tartım/kalite karşılaştırması tamamlanan bölümleriyle gösterilir. Bu birleşik başlıktaki EPA 40 CFR 50–53’ün tüm eklerinin ve eşdeğer cihaz koşullarının nihai karşılaştırması tamamlanmadı. |
 | TS 2341 / TS 2342 / SKHKKY Ek-2 saha yaklaşımı | Birincil kaynak eksik | İlgili tam birincil yöntem/mevzuat nüshası yeterli değil. Eğitim notu, kurum içi talimat ve yaklaşım özeti birincil standart yerine geçmez. |
 | ISDL / MID | Birincil kaynak eksik | İlgili tam birincil yöntem/mevzuat nüshası yeterli değil. Eğitim notu, kurum içi talimat ve yaklaşım özeti birincil standart yerine geçmez. |
@@ -48,6 +48,8 @@ Aşağıdaki durumlar kaynak erişimini ve uygulamadaki seçili saha bölümleri
 
 D26 dosyası ISO 16911 standardının tam metni değil, eğitim sunumudur. Tam standart L04; VOC tam metni L05’tir. D31’e eşit yeni 12141 yüklemesi 2024 baskısı değildir. Lisanslı PDF’ler açık uygulama deposuna kopyalanmaz; özgün Türkçe rehber, kaynak izleri ve dosya özetleri tutulur.
 
-ISO 16911-1 ikinci baskı 27 Kasım 2026 kontrolünde 60.00 (under publication), planlanan tarih Aralık 2026 durumundadır. 2013 baskısıyla hazırlanmış kart yeni baskıya göre doğrulanmış sayılmaz. ISO ve EN/TS kabul tarihleri ayrı izlenir.
+D25 dosyasının kapağı DS/EN 1948-1:2006, EN ile IDT’dir; adındaki TS ibaresi Türkiye ulusal baskı kanıtı değildir. EN1948’in seçili örnekleri Türkçe rehberde özgün olarak anlatılır; tam metin yayımlanmaz.
+
+ISO 16911-1 ikinci baskı 30 Kasım 2026 kontrolünde 60.00 (under publication), planlanan tarih Aralık 2026 durumundadır. 2013 baskısıyla hazırlanmış kart yeni baskıya göre doğrulanmış sayılmaz. ISO ve EN/TS kabul tarihleri ayrı izlenir.
 
 Kaynak: https://www.iso.org/standard/85707.html ; https://www.iso.org/standard/57947.html

@@ -41,7 +41,7 @@ def validate(data, source_index):
         nodes = p['train']
         assert len({x['id'] for x in nodes}) == len(nodes), f'{p["id"]}: düğüm kimliği'
         for n in nodes:
-            assert n['kind'] in {'probe', 'filter', 'impinger', 'condenser', 'adsorber', 'trap', 'meter'}
+            assert n['kind'] in {'probe', 'filter', 'impinger', 'condenser', 'adsorber', 'trap', 'meter', 'cyclone'}
             assert n['label'] and n['content']
         if p['reviewState'] == 'pending':
             assert not nodes, 'Doğrulanmamış metoda komşu metodun şeması atanamaz'
@@ -56,13 +56,21 @@ def validate(data, source_index):
             assert (ROOT/asset).read_bytes().startswith(b'\x89PNG\r\n\x1a\n'), 'Şema PNG asseti eksik/bozuk'
             assert not nodes, 'Aynı kartta iki çelişkili tren gösterilemez'
             assert diagram['shared'][-1]['kind']=='splitter'
-            assert len(diagram['branches'])==2
+            mixing=diagram.get('type')=='mixing'
+            assert len(diagram['branches'])==(1 if mixing else 2)
             all_nodes=diagram['shared']+sum([b['nodes'] for b in diagram['branches']],[])
+            if mixing:
+                assert diagram['branches'][0]['id']=='sample'
+                assert len(diagram['dilution']['nodes'])>=2
+                all_nodes+=diagram['dilution']['nodes']
             if diagram.get('type')=='dilution':
                 assert diagram['dilution']['id'] not in {n['id'] for n in all_nodes}
                 assert diagram['dilution']['content'] and diagram['dilution']['label']
                 assert diagram['branches'][0]['id']=='excess' and diagram['branches'][0]['nodes'][-1]['kind']=='trap'
             assert len({n['id'] for n in all_nodes})==len(all_nodes), 'Kol/düğüm kimlikleri çakışıyor'
+            for n in all_nodes:
+                assert n['kind'] in {'probe','filter','impinger','condenser','adsorber','trap','meter','splitter','cyclone'}
+                assert n['content'] and n['label']
             for branch in diagram['branches']:
                 assert branch['label']
                 if diagram.get('type')!='dilution' or branch['id']!='excess':
