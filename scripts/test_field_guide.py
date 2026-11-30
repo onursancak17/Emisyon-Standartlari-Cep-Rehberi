@@ -100,6 +100,15 @@ class FieldGuideTests(unittest.TestCase):
                 leak=next(s['items'] for s in p['phases'] if s['title']=='Kaçak kontrolü')
                 self.assertTrue(any('§7.2(c)' in s and '<%5' in s for s in leak),p['id'])
 
+    def test_legacy_education_no_longer_reintroduces_known_wrong_instructions(self):
+        for filename in ('education_notes.json','education_notes_extra.json'):
+            notes=json.loads((ROOT/'assets'/filename).read_text(encoding='utf-8'))
+            for code in ('EPA Method 4','EPA Method 29','TS EN 1948-1'):
+                self.assertTrue(notes[code][0].startswith('Kaynak eşleştirmesi:'),code)
+            self.assertNotIn('0,001242',' '.join(notes['EPA Method 4']))
+            self.assertNotIn('prob bacaya yerleştirilir fakat',' '.join(notes['TS EN 1948-1']))
+            self.assertIn('prob bacaya sokulmaz',' '.join(notes['TS EN 1948-1']))
+
     def test_pah_dioxin_do_not_share_generic_bottle_train(self):
         for pid in ('pah_iso11338_b','dioxin_en1948_filter'):
             kinds = [x['kind'] for x in P[pid]['train']]

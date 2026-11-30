@@ -254,7 +254,7 @@ class StandardDetailPage extends StatelessWidget {
           Wrap(spacing: 8, runSpacing: 8, children: [_MiniChip(label: item.category), _MiniChip(label: item.subgroup), _MiniChip(label: item.code)]),
           const SizedBox(height: 16),
           const _UnitInfoBlock(),
-          const GuideNotice(text: 'Bu katalogdaki genel notların ayrıntılı kaynak eşleştirmesi sürüyor. Metoda özgü şema ve kontrol durumunu ana ekrandaki parametre rehberinden incele; eski eğitim notları tam yöntem onayı sayılmaz.'),
+          const GuideNotice(text: 'Kaynakla karşılaştırılmış eğitim özetleri ayrı metot/varyant kartlarından üretilir. Arşiv görsellerinin ve sesli anlatımların tam teknik karşılaştırması henüz tamamlanmadı. Metoda özgü düzen ve açık koşullar parametre rehberindedir.'),
           _AudioNotesBlock(notes: item.audioNotes),
           _InfoBlock(title: labels.purposeTitle, body: item.purpose),
           _VisualNotesBlock(notes: purposeNotes),
@@ -504,7 +504,7 @@ class _AudioCardState extends State<_AudioCard> {
             const SizedBox(height: 8),
             Text(widget.note.title, style: Theme.of(context).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
             const SizedBox(height: 4),
-            Text('Offline APK içinden çalar. İnternet gerekmez.', style: Theme.of(context).textTheme.bodySmall),
+            Text('Çevrimdışı eğitim kaydı. Tam teknik karşılaştırması tamamlanmadı; sayısal saha talimatı için seçili yöntem kartını kullan.', style: Theme.of(context).textTheme.bodySmall),
             if (_loading) ...[
               const SizedBox(height: 12),
               const LinearProgressIndicator(),
@@ -599,7 +599,10 @@ class _VisualNotesBlock extends StatelessWidget {
             elevation: 0,
             color: Theme.of(context).colorScheme.tertiaryContainer.withAlpha(120),
             margin: const EdgeInsets.only(bottom: 12),
-            child: Padding(
+            child: ExpansionTile(
+              title:Text('Arşiv görseli · ${note.title}'),
+              subtitle:const Text('Teknik eşleştirmesi bekliyor; görseli incelemek için aç.'),
+              children:[Padding(
               padding: const EdgeInsets.all(14),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -619,6 +622,7 @@ class _VisualNotesBlock extends StatelessWidget {
                   Text('Görseli büyütmek için dokun veya çift dokun.', style: Theme.of(context).textTheme.bodySmall),
                 ],
               ),
+              )],
             ),
           ),
       ],
@@ -832,9 +836,12 @@ class StandardsRepository {
 
   static List<String> _collectStrings(Map<String, List<String>> index, Set<String> keys) {
     final result = <String>[];
+    final seen = <String>{};
     for (final key in keys) {
       if (key.isEmpty) continue;
-      result.addAll(index[key] ?? const <String>[]);
+      for(final note in index[key] ?? const <String>[]) {
+        if(seen.add(note)) result.add(note);
+      }
     }
     return result;
   }

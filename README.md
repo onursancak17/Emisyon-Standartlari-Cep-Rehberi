@@ -1,10 +1,12 @@
 # Emisyon İmisyon Ölçüm Standartları
 
-## 0.9.0 — siklonlu, soğutulmuş prob ve seyreltme varyantları
+## 0.9.1 — kaynakla eşleşen eğitim notları ve yeni tren varyantları
 
 51 metot/varyant kartı, 43 çizim ve 225 açıklamalı soru (31 imisyon). EPA26A siklonlu doymuş gaz, EN1948 soğutulmuş prob (B.7), otomatik/manuel seyreltme (B.5/B.6), PAH seyreltme A ve soğutulmuş prob C ayrı kartlardır. Tek çıkışlı seyreltme, fazla çıkışlı VOC düzeninden ayrı çizilir; bütün çizimler çevrimdışı yakınlaştırılır.
 
 EN1948 ana metninin <%5 kaçak, blank, validasyon ve işaretli standart geri kazanımı şartları eklendi. PAH Part1’in 1 hafta/tercihen 24 saat ekstraksiyon hükmü tüm PAH kartlarına işlendi; Part2 seçenekleri otomatik süre uzatımı sayılmaz. Kaynak D25’in gerçek kapağı DS/EN olarak düzeltildi. [0.9.0 teknik karşılaştırma kaydı](docs/DOGRULAMA_0_9_0.md).
+
+Eski eğitim notlarında kaynak kartlarıyla çelişen dioksin blankı, EPA29 cıva şişeleri, VOC kırılma oranı ve nem katsayıları düzeltildi. Özetler kaynak kontrollü kartlardan üretilir; özdeş notlar tekrar gösterilmez. Arşiv görselleri ve ses kayıtlarının açık kalan teknik kontrolü görünür tutulur. [0.9.1 karşılaştırma kaydı](docs/DOGRULAMA_0_9_1.md).
 
 **Bütün standartların nihai teknik doğrulaması tamamlanmadı.** Açık karşılaştırmalar ve eksik tam metinler [teknik doğrulama matrisinde](docs/TEKNIK_DOGRULAMA_MATRISI.md) ve uygulamanın kaynaklar ekranında görünür. APK, ilgili commit’in derleme ve çevrimdışı Android kabul adımları başarıyla tamamlandıktan sonra Actions Artifacts bölümünden indirilir.
 

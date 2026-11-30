@@ -7,6 +7,16 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   late Map<String, dynamic> data;
   setUpAll(() async { data = await FieldGuideRepository.load(); });
+  test('Catalog education uses source profiles without duplicate notes', () async {
+    final items=await StandardsRepository.loadItems();
+    for(final code in ['EPA Method 4','EPA Method 29','TS EN 1948-1']) {
+      final notes=items.firstWhere((x)=>x.code==code).educationNotes;
+      expect(notes.first,startsWith('Kaynak eşleştirmesi:'));
+      expect(notes.toSet().length,notes.length,reason:code);
+      if(code=='EPA Method 4') expect(notes.join(' '),isNot(contains('0,001242')));
+      if(code=='TS EN 1948-1') expect(notes.join(' '),isNot(contains('prob bacaya yerleştirilir fakat')));
+    }
+  });
   test('Signed angles cannot cancel each other; zero points count', () {
     expect(FieldMath.averageAbsoluteAngles([25, -25, 0]), closeTo(50/3, 1e-12));
     expect(FieldMath.averageAbsoluteAngles([20, -20]),20);
