@@ -5,10 +5,12 @@
     "Gerçek çekilen normal/kuru hacim hedef hacmin altında kalırsa sonuç limit altında olsa bile raporlanabilirlik zayıflayabilir; raporda açıklama gerekir."
   ],
   "TS EN 15259 / EPA Method 1": [
-    "Kaynak türü: arşiv eğitim/talimat aktarımı; tam birincil standartla nihai karşılaştırması tamamlanmadı. Sayısal hükümleri güncel metot diye kullanmadan kaynak baskısını ve kurum uygulamasını doğrula.",
-    "TS dairesel kesit, TS dikdörtgen kesit ve EPA Method 1 görselleri ayrı değerlendirilir. EPA Method 1 H1/H2 grafiği TS dairesel kesit tablosu gibi kullanılmaz.",
-    "TS/ISO tarafında nokta seçimi ve port planı EN 15259, ISO 9096, ISO 12141 ve TS EN 13284-1 mantığıyla; EPA tarafında EPA 1 / EPA 1A mantığıyla yapılır.",
-    "Gaz akış yönü baca eksenine göre 15-20° sınırını aşarsa, ters akış veya sıfıra yakın hız varsa, travers sayısı artırılır veya alternatif nokta aranır. Uygunsuzluk rapora yazılır."
+    "Kaynak ayrımı: EN15259 tam metni eksik; bu başlık iki yöntemin bütün koşullarının nihai onayı değildir. EPA1 girdap kontrolü ve EN ISO16911 noktasal yön şartları ayrı değerlendirilir.",
+    "EPA Method1 §11.4: bütün travers noktalarının null açılarını işaretleri birbirini götürmeden mutlak değerle ortala; sıfır açılı noktalar da paydadadır. Ortalama |α| >20° ise bu prosedüre göre akış uygun değildir; gerekli yetkili onaylı alternatif yöntem gerekir. Bu, her nokta için 20° sınırı değildir.",
+    "EN ISO16911-1 §9.3.5: herhangi bir noktada teğetsel açı >15° ise yön/hız ölçebilen yöntem ve uygun noktasal düzeltme gerekir. EPA ortalamasının 20° altında olması EN ölçüm yerini otomatik uygun yapmaz. Kaynak L04 PDF26–27.",
+    "Nokta artırmak veya rapora sapma notu yazmak uygunsuz girdabı kendiliğinden uygun hale getirmez. Uygulanabilir alternatif prosedürün tüm koşulları ve gereken onay ayrıca sağlanır.",
+    "Platform, gerçek kesit, port erişimi, bozucu etki mesafeleri, ters akış ve temsil edicilik seçili metoda göre değerlendirilir. Dairesel/dikdörtgen grid ile EPA grafikleri birbirinin yerine kullanılmaz.",
+    "EPA1 kaynak nüshası: 30.05.2023, §11.4; https://www.epa.gov/system/files/documents/2023-09/2023%20Final%20MS%20%20Method%201_0.pdf . Ayrıntılı adımlar uygulamadaki uygunsuz ölçüm yeri/girdap bölümündedir."
   ],
   "EPA Method 2 / TS EN ISO 16911 / TS ISO 10780": [
     "Kaynak eşleştirmesi: bu eğitim özeti, parametre rehberindeki ayrı metot/varyant kartlarından üretilir. Eski eğitim/talimat reçetesi güncel standart şartı olarak birleştirilmez; ayrıntılı aşamalar ve açık koşullar ilgili karttadır.",
@@ -65,10 +67,9 @@
     "Baca içi filtre — kuru hacim ölçümü · Saklama ve taşıma: Filtre/tartılacak parçalar kapalı, elektrostatik etkisi olmayan ve bulaşma yapmayan taşıma kabında; yıkamalar etiketli sızdırmaz uygun kapta. İncelenen saha maddelerinde bütün numunelere uygulanacak sayısal soğuk saklama ve azami analiz bekletme süresi verilmez; laboratuvar kabul planı ayrıca gerekir. Tartım desikatörden çıkarıldıktan sonra 1 dk içinde; ilk okumadan sonra 5 s arayla iki ek okuma. Terazi/üç eş kontrol parçası ve iklim kayıtlarıyla drift/yüzdürme etkileri değerlendirilir. Reaktif kalıntısı ve filtre reaksiyonları kütleye etki edebilir."
   ],
   "ISO 12141": [
-    "Kaynak türü: arşiv eğitim/talimat aktarımı; tam birincil standartla nihai karşılaştırması tamamlanmadı. Sayısal hükümleri güncel metot diye kullanmadan kaynak baskısını ve kurum uygulamasını doğrula.",
-    "ISO 12141 düşük toz derişimlerinde elle gravimetrik ölçüm yaklaşımıdır. Numune alma düzlemi bozucu etkilerden mümkün olduğunca uzak seçilir; açık havaya açılan bacalarda baca çıkışına mesafe 5 hidrolik çap olmalıdır.",
-    "Dairesel kesitlerde iki çap hattı esas alınır; nokta sayısı düzlem alanına göre seçilir. Büyük bacalarda genellikle 20 nokta yeterli kabul edilir.",
-    "Kurutulmuş/şartlandırılmış filtre, saha körü, kaçak testi, toplam kuru hacim, tartım belirsizliği ve minimum kütle hedefi birlikte değerlendirilir."
+    "Kaynak baskısı: eldeki D31, TS ISO12141:2004 / ISO12141:2002 esaslıdır. ISO12141:2024 tam metni bulunmadığı için bu başlık yeni baskının saha talimatı olarak sunulmaz.",
+    "Düşük tozda blank, filtre hazırlığı/tartımı, kaçak, temsil edici grid, hedef kütle ve gaz referansı birlikte değerlendirilir. Nokta sayısı veya baca ağzı mesafesi eski nottaki tek sayıdan güncel baskıya genellenmez.",
+    "EN13284-1 veya ISO9096 seçilecekse kendi kartı ve kendi kaynak baskısı kullanılır; eksik ISO12141:2024 bu yöntemlerin sayılarıyla tamamlanmış sayılmaz."
   ],
   "EPA Method 17": [
     "Kaynak eşleştirmesi: bu eğitim özeti, parametre rehberindeki ayrı metot/varyant kartlarından üretilir. Eski eğitim/talimat reçetesi güncel standart şartı olarak birleştirilmez; ayrıntılı aşamalar ve açık koşullar ilgili karttadır.",

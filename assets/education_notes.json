@@ -1,16 +1,11 @@
 {
   "TS EN 15259 / EPA Method 1": [
-    "Kaynak türü: arşiv eğitim/talimat aktarımı; tam birincil standartla nihai karşılaştırması tamamlanmadı. Sayısal hükümleri güncel metot diye kullanmadan kaynak baskısını ve kurum uygulamasını doğrula.",
-    "Ölçüm yerinde en kritik konu, numunenin bacayı temsil etmesidir. Eğitim dokümanındaki yaklaşımda port seçimi sadece erişilebilirlik değil; akışın düzgünlüğü, bozucu etkiler, girdap ve negatif akım açısından değerlendirilir.",
-    "Baca eksenine göre gaz akış açısı EN/ISO yaklaşımında 15°'den, EPA yaklaşımında 20°'den küçük olmalıdır. Bu sınır aşılırsa hız ölçümü, izokinetik hesap ve kirletici numune alma güvenilirliği azalır.",
-    "Ölçüm düzleminde negatif akım olmamalıdır. Pitot tüp için hız basıncı en az 5 Pa üzerinde olmalı; en yüksek/en düşük mevzi gaz hızı oranı 3:1'den küçük olmalıdır.",
-    "Her port ve traverse noktası için sahada fotoğraf, kroki, baca kesiti, port derinliği ve bozucu etki mesafesi kaydı tutulmalıdır.",
-    "Bozucu etkiye yakın yerde ölçüm zorunlu kalıyorsa bu durum raporda sapma/temsil notu olarak yazılmalıdır; sessizce normal ölçüm gibi gösterilmemelidir.",
-    "ÖLÇÜM TALİMATI KONTROLÜ: Sahaya çıkmadan önce baca/kanal çapı, port sayısı, platform güvenliği, port yönleri, ölçüm amacı ve istenen parametreler iş emriyle karşılaştırılır.",
-    "ÖLÇÜM TALİMATI KONTROLÜ: Port kapağı açıldığında sıcak gaz, basınç, geri tepme, toz boşalması ve iş güvenliği riski gözlenir; uygunsuzluk varsa ölçüm başlamadan kayıt altına alınır.",
-    "ÖLÇÜM TALİMATI KONTROLÜ: Porttan probun tüm noktalara ulaşabildiği fiziksel olarak denenir. Ulaşılamayan nokta varsa nokta sayısı değiştirilmez; sapma gerekçesi raporda yazılır.",
-    "ÖLÇÜM TALİMATI KONTROLÜ: Yuvarlak bacada çap, dikdörtgen bacada iki kenar ve porttan duvara kadar olan iç derinlik ölçülerek traverse planı sahada tekrar doğrulanır.",
-    "ÖLÇÜM TALİMATI KONTROLÜ: Ölçüm düzlemi seçimi tamamlanmadan partikül, metal, HCl veya debi ölçüm cihazı kurulmuş olsa bile numune alma başlatılmaz."
+    "Kaynak ayrımı: EN15259 tam metni eksik; bu başlık iki yöntemin bütün koşullarının nihai onayı değildir. EPA1 girdap kontrolü ve EN ISO16911 noktasal yön şartları ayrı değerlendirilir.",
+    "EPA Method1 §11.4: bütün travers noktalarının null açılarını işaretleri birbirini götürmeden mutlak değerle ortala; sıfır açılı noktalar da paydadadır. Ortalama |α| >20° ise bu prosedüre göre akış uygun değildir; gerekli yetkili onaylı alternatif yöntem gerekir. Bu, her nokta için 20° sınırı değildir.",
+    "EN ISO16911-1 §9.3.5: herhangi bir noktada teğetsel açı >15° ise yön/hız ölçebilen yöntem ve uygun noktasal düzeltme gerekir. EPA ortalamasının 20° altında olması EN ölçüm yerini otomatik uygun yapmaz. Kaynak L04 PDF26–27.",
+    "Nokta artırmak veya rapora sapma notu yazmak uygunsuz girdabı kendiliğinden uygun hale getirmez. Uygulanabilir alternatif prosedürün tüm koşulları ve gereken onay ayrıca sağlanır.",
+    "Platform, gerçek kesit, port erişimi, bozucu etki mesafeleri, ters akış ve temsil edicilik seçili metoda göre değerlendirilir. Dairesel/dikdörtgen grid ile EPA grafikleri birbirinin yerine kullanılmaz.",
+    "EPA1 kaynak nüshası: 30.05.2023, §11.4; https://www.epa.gov/system/files/documents/2023-09/2023%20Final%20MS%20%20Method%201_0.pdf . Ayrıntılı adımlar uygulamadaki uygunsuz ölçüm yeri/girdap bölümündedir."
   ],
   "EPA Method 2 / TS EN ISO 16911 / TS ISO 10780": [
     "Kaynak eşleştirmesi: bu eğitim özeti, parametre rehberindeki ayrı metot/varyant kartlarından üretilir. Eski eğitim/talimat reçetesi güncel standart şartı olarak birleştirilmez; ayrıntılı aşamalar ve açık koşullar ilgili karttadır.",

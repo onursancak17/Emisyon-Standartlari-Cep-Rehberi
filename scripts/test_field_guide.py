@@ -108,6 +108,9 @@ class FieldGuideTests(unittest.TestCase):
             self.assertNotIn('0,001242',' '.join(notes['EPA Method 4']))
             self.assertNotIn('prob bacaya yerleştirilir fakat',' '.join(notes['TS EN 1948-1']))
             self.assertIn('prob bacaya sokulmaz',' '.join(notes['TS EN 1948-1']))
+            site=' '.join(notes['TS EN 15259 / EPA Method 1'])
+            self.assertIn('Ortalama |α| >20°',site)
+            self.assertNotIn('15-20°',site)
 
     def test_pah_dioxin_do_not_share_generic_bottle_train(self):
         for pid in ('pah_iso11338_b','dioxin_en1948_filter'):
